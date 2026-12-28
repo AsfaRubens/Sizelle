@@ -22,14 +22,14 @@ async function rafraichir() {
 }
 
 // ---------- Famille ----------
-const VIDE = () => ({ v: 1, gens: [], actuel: null, masque: false, sys: 'fr' });
+const VIDE = () => ({ v: 1, gens: [], actuel: null, masque: false, sys: 'fr', favs: [] });
 const PEAUX = [['Très claire', '#f6d3b8'], ['Claire', '#efc3a0'], ['Mate', '#d99f72'], ['Brune', '#a86d45'], ['Foncée', '#7a4a2e'], ['Très foncée', '#54301e']];
 const CHEVEUX = [['Noirs', '#1f1713'], ['Bruns', '#4a2b1d'], ['Châtains', '#8a5530'], ['Blonds', '#dcae58'], ['Roux', '#b84f22'], ['Gris', '#b9b4ac']];
 const COIFS = [['longs', 'Longs'], ['courts', 'Courts'], ['couettes', 'Couettes']], FONDS = ['#ffe98f', '#d9e8f7', '#fbdbe7', '#dff0dc', '#ece6da'], HAUTS = ['#c2185b', '#2c7a6b', '#e8743b', '#5a4a9c', '#2f5d9b'];
 const BORNES = { b: [30, 175], w: [30, 165], h: [30, 185], d: [50, 130], st: [40, 215], pied: [7, 34], tete: [32, 66], poids: [30, 180] };
 const propre = (d) => { // ne garde que des données au bon format, venues du stockage ou d'une sauvegarde collée
   if (!d || d.v !== 1 || !Array.isArray(d.gens)) return null;
-  const o = VIDE(); o.masque = !!d.masque; o.sys = ['fr', 'eu', 'uk'].includes(d.sys) ? d.sys : 'fr';
+  const o = VIDE(); o.masque = !!d.masque; if (Array.isArray(d.favs)) o.favs = [...new Set(d.favs.filter((n) => typeof n === 'string').map((n) => n.slice(0, 60)))].slice(0, 300); o.sys = ['fr', 'eu', 'uk'].includes(d.sys) ? d.sys : 'fr';
   for (const g of d.gens.slice(0, 60)) {
     if (!g || !M.TYPES[g.type]) continue; const m = {}, est = {};
     for (const k in BORNES) { const v = +g.m?.[k]; if (g.m?.[k] != null && v >= BORNES[k][0] && v <= BORNES[k][1]) { m[k] = v; if (g.est?.[k]) est[k] = 1; } }
@@ -90,13 +90,16 @@ async function portraitsManquants() {
 const retour = (txt, a) => `<button class="retour" data-a="${a}">${h(txt)}</button>`;
 const seg = (nom, L, val, a) => `<div class="seg" role="group" aria-label="${h(nom)}">${L.map(([v, t]) => `<button data-a="${a}:${h(v)}" aria-pressed="${v === val}">${h(t)}</button>`).join('')}</div>`;
 const puces = (nom, L, val, a) => `<div class="puces" role="group" aria-label="${h(nom)}">${L.map(([v, t]) => `<button data-a="${a}:${h(v)}" aria-pressed="${v === val}">${h(t)}</button>`).join('')}</div>`;
+const estFav = (n) => D.favs.includes(n);
+const etoile = (n) => `<button class="fav" data-a="fav:${h(n)}" aria-pressed="${estFav(n)}" aria-label="${h(n)} en favori"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.3 1.2 6.3L12 17.1l-5.6 3.1 1.2-6.3L3 9.6l6.3-.8z"/></svg></button>`;
+const choixMarques = (N, sel) => { const o = (L) => L.map((n) => `<option ${n === sel ? 'selected' : ''}>${h(n)}</option>`).join(''), F = N.filter(estFav), A = N.filter((n) => !estFav(n)); return F.length ? `<optgroup label="Vos favorites">${o(F)}</optgroup><optgroup label="Les autres">${o(A)}</optgroup>` : o(N); };
 const nav = (ou) => `<nav aria-label="Navigation">${[['fiche', 'Fiche'], ['rayon', 'Rayons'], ['essayage', 'Essayage'], ['marque', 'Marques']].map(([r, t]) => `<button data-a="va:${r}"${r === ou ? ' aria-current="page"' : ''}>${t}</button>`).join('')}</nav>`;
 const cm = (p, k) => `${p.est[k] ? 'env. ' : ''}${vg(p.m[k])} ${MESURES[k].u || 'cm'}`;
 const manqueTxt = (p, r) => { const L = M.manque(p, r).map((k) => MESURES[k].titre.toLowerCase()); return L.length > 1 ? L.slice(0, -1).join(', ') + ' et ' + L.at(-1) : L[0] || ''; };
 const resume = (p) => { if (aRemesurer(p)) return ['À remesurer', 1]; const t = adulte(p) ? (p.type === 'femme' && M.frequente(p, 'robes')) || M.frequente(p, 'bas') || M.frequente(p, 'hauts') : p.m.st && M.frequente(p, 'vetements'), s = p.m.pied && M.frequente(p, 'chaussures'); return t || s ? [[t, s && 'pointure ' + s].filter(Boolean).join(', '), 0] : ['À mesurer', 1]; };
 
 // État passager des écrans
-let ecran = { n: 'famille' }, br = null, mes = 'b', articles = [], ouvert = '', ray = 'hauts', ess = { t: 'jean', m: null, i: null }, mq = null, av = null, msg = '', confirme = '';
+let ecran = { n: 'famille' }, br = null, mes = 'b', articles = [], ouvert = '', favSeul = false, ray = 'hauts', ess = { t: 'jean', m: null, i: null }, mq = null, av = null, msg = '', confirme = '';
 
 const ECRANS = {
 famille() {
@@ -172,7 +175,9 @@ rayon() {
   return `<header class="jaune tete"><div class="barre">${retour(p.nom, 'va:fiche')}<span>${h(mt)}</span></div>${puces('Rayon', R.map((k) => [k, M.RAYONS[k].nom]), ray, 'rayon')}</header>
 <main class="plein" style="gap:0"><h1 style="font-size:26px">${r.nom}, par marque</h1><p class="note" style="margin:5px 0 12px">${rien && dispo.length ? '' : dispo.length ? note : 'Aucune marque relevée ici pour l’instant.'}</p>
 ${sg}${rien && dispo.length && ray !== 'soutiens' ? `<div class="conseil"><h3>À compléter : ${h(manqueTxt(p, ray))}</h3><p>${dispo.length} marque${dispo.length > 1 ? 's' : ''} dans ce rayon.</p><button class="gros" style="margin-top:12px" data-a="mesurer:${man[0]}">Mesurer</button></div>` : ''}
-${L.map((x) => ligne(p, x)).join('')}</main>${nav('rayon')}`;
+${L.length && D.favs.length ? `<label class="coche" style="font-size:17px;padding-bottom:6px"><input type="checkbox" data-c="favseul" ${favSeul ? 'checked' : ''}>Mes favorites seulement</label>` : ''}
+${favSeul && D.favs.length && L.length && !L.some((x) => estFav(x.marque)) ? '<p>Aucune de vos marques favorites dans ce rayon.</p>' : ''}
+${[...L.filter((x) => estFav(x.marque)), ...(favSeul && D.favs.length ? [] : L.filter((x) => !estFav(x.marque)))].map((x) => ligne(p, x)).join('')}</main>${nav('rayon')}`;
 },
 
 essayage() {
@@ -185,7 +190,7 @@ essayage() {
   return `<section class="nuit">${tete}${scene({ p, o: { tenue: ess.t, vue: 'scene', haut: { jean: '#ffffff', robe: '#ef7a3a', pull: '#2fa58d' }[ess.t], ec: v.ec }, alt: `Personnage de ${p.nom}, ${nom}` }, '', '<button class="tourne" data-a="tourne">Faire un tour</button>')}</section>
 <div class="feuille"><div aria-live="polite"><h1>${h(v.t)}</h1><p style="margin-top:4px">${h(nom + '. ' + v.d)}</p></div>
 ${puces('Vêtement', P, ess.t, 'ess-t')}
-<label class="champ">Marque<select data-c="ess-m">${L.map((y) => `<option ${y === x ? 'selected' : ''}>${h(y.marque)}</option>`).join('')}</select></label>
+<label class="champ">Marque<select data-c="ess-m">${choixMarques(L.map((y) => y.marque), x.marque)}</select></label>
 <div class="tailles" role="group" aria-label="Taille">${T.map(([j, t]) => `<button data-a="ess-i:${j}" aria-pressed="${j === i}">${h(M.nette(t))}</button>`).join('')}</div>
 <p class="note">Vêtement type : ce n’est pas l’article réel de la marque.</p></div>${nav('essayage')}`;
 },
@@ -194,8 +199,8 @@ marque() {
   const N = M.donnees.marques.map((m) => m.n); if (!N.includes(mq)) mq = N.includes('H&M') ? 'H&M' : N[0];
   const m = M.donnees.marques.find((x) => x.n === mq);
   const gens = D.gens.map((p, i) => { const R = M.rayonsDe(p.type).filter((r) => M.grillesDe(m, p.type, r)); if (!R.length) return ''; const F = R.map((r) => { const x = M.pour(p, m, r); return [M.RAYONS[r].nom, !x ? '–' : x.hors || !x.on.length ? 'Hors grille' : r === 'soutiens' ? M.systeme(x.g.z[x.on[0]], D.sys) : M.nom(x)]; }); return `<section>${sans3D() ? '' : portrait(p, i)}<div style="flex:1"><h3 style="font-weight:600">${h(p.nom)}</h3><div class="trois">${F.map(([a, b]) => `<div><small>${a}</small><strong>${h(b)}</strong></div>`).join('')}</div></div></section>`; }).join('');
-  return `<header class="jaune tete"><div class="barre">${retour('Famille', 'va:famille')}</div><h1 style="font-size:36px">Chez ${h(mq)}</h1><p>Toutes les tailles de la famille, à montrer en magasin.</p>
-<label class="champ">Changer de marque<select data-c="mq">${N.map((x) => `<option ${x === mq ? 'selected' : ''}>${h(x)}</option>`).join('')}</select></label></header>
+  return `<header class="jaune tete"><div class="barre">${retour('Famille', 'va:famille')}</div><div class="titre-fav"><h1 style="font-size:36px">Chez ${h(mq)}</h1>${etoile(mq)}</div><p>Toutes les tailles de la famille, à montrer en magasin.</p>
+<label class="champ">Changer de marque<select data-c="mq">${choixMarques(N, mq)}</select></label></header>
 <main class="plein gens" style="gap:0">${gens || `<p>Sizelle n’a pas encore de grille ${h(mq)} pour les personnes de votre famille.</p>`}</main>${nav('marque')}`;
 },
 
@@ -247,7 +252,7 @@ function ligne(p, x) {
   const z = x.g.z, c = ouvert === x.marque, sg = ray === 'soutiens' || ray === 'collants', nm = (i) => ray === 'soutiens' ? M.systeme(z[i], D.sys) : M.nette(z[i][0]);
   const t = x.hors ? `<strong class="hors">${sg ? 'Hors grille' : (x.hors > 0 ? 'Au-delà du ' : 'En dessous du ') + h(nm(x.hors > 0 ? z.length - 1 : 0))}</strong>` : `<span>${sg && x.voisine != null ? `<small>ou ${h(nm(x.voisine))}</small>` : ''}<strong>${h(x.on.map(nm).join(' ou '))}</strong></span>`;
   const a = p.avis[M.cle(x.marque, ray)];
-  return `<article class="r"><button data-a="detail:${h(x.marque)}" aria-expanded="${c}"><div class="l"><h3>${h(x.marque)}</h3>${t}</div>${sg ? '' : `<div class="rib" aria-hidden="true"><div style="transform:translateX(${-(x.p + 0.5) * 66}px)">${z.map((q, i) => `<span class="${x.on.includes(i) && !x.hors ? 'on' : ''}">${h(nm(i))}</span>`).join('')}</div></div>`}</button>
+  return `<article class="r">${etoile(x.marque)}<button class="ouvre" data-a="detail:${h(x.marque)}" aria-expanded="${c}"><div class="l"><h3>${h(x.marque)}</h3>${t}</div>${sg ? '' : `<div class="rib" aria-hidden="true"><div style="transform:translateX(${-(x.p + 0.5) * 66}px)">${z.map((q, i) => `<span class="${x.on.includes(i) && !x.hors ? 'on' : ''}">${h(nm(i))}</span>`).join('')}</div></div>`}</button>
 ${c ? `<div class="plus-info">${x.partiel ? '<p>Conseil partiel : il manque une mesure, chez la personne ou chez la marque.</p>' : ''}${a ? `<p>Votre avis du ${enDate(a.d)} : ${{ petit: 'trop petit', parfait: 'parfait', grand: 'trop grand' }[a.r]}. Le conseil en tient compte.</p>` : ''}
 <p class="note">${x.g.q ? 'Guide publié par la marque' : 'Source indirecte : guide repris par un autre site'}, relevé le ${enDate(x.g.d)}. ${(x.g.m || []).map((s) => h(s) + '.').join(' ')} ${x.g.s.map((u, i) => `<a href="${h(u)}" target="_blank" rel="noopener noreferrer">Voir la source${x.g.s.length > 1 ? ' ' + (i + 1) : ''}</a>`).join(', ')}</p>
 <div class="duo">${['hauts', 'bas', 'robes', 'vetements'].includes(ray) ? `<button class="gros vide" data-a="essaie:${h(x.marque)}">Essayer</button>` : ''}${x.hors || sg || ray === 'chapeaux' ? '' : `<button class="gros vide" data-a="avis:${h(x.marque)}">Donner un avis</button>`}</div></div>` : ''}</article>`;
@@ -287,6 +292,7 @@ const ACTIONS = {
   'art-plus': () => { const p = moi(), pub = M.TYPES[p.type].pub, G = M.donnees.marques.flatMap((m) => m.g.map((g, i) => ({ m, g, i })).filter(({ g }) => pub.includes(g.p) && g.r !== 'Soutien-gorge' && g.z.some((z) => ['b', 'w', 'h'].some((k) => M.mil(z, k) != null)))), x = G[br.art.g]; articles.push({ marque: x.m.n, g: x.i, t: br.art.t }); rendre(1); },
   'art-moins': (i) => { articles.splice(+i, 1); rendre(1); },
   'art-ok': () => { const p = moi(); for (const [k, v] of Object.entries(M.deduire(articles))) { pose(p, k, v); p.est[k] = 1; } articles = []; br = null; sauve(); va('fiche'); },
+  fav: (n) => { D.favs = estFav(n) ? D.favs.filter((x) => x !== n) : [...D.favs, n]; if (!D.favs.length) favSeul = false; sauve(); rendre(1); },
   rayon: (r) => { ray = r; ouvert = ''; if (ecran.n === 'rayon') rendre(1); else va('rayon'); }, detail: (m) => { ouvert = ouvert === m ? '' : m; rendre(1); }, sys: (s) => { D.sys = s; sauve(); rendre(1); },
   essaie: (m) => { ess = { t: { hauts: 'pull', bas: 'jean', robes: 'robe', vetements: 'pull' }[ray], m, i: null }; va('essayage'); }, 'ess-t': (t) => { ess.t = t; ess.i = null; rendre(1); AV?.tourne(); }, 'ess-i': (i) => { ess.i = +i; ess.m = $('[data-c=ess-m]').value; rendre(1); }, tourne: () => AV?.tourne(),
   fesses: (i) => { moi().fesses = +i; sauve(); rendre(1); }, baille: (i) => { moi().baille = +i; sauve(); rendre(1); },
@@ -298,7 +304,7 @@ const ACTIONS = {
   efface: () => { confirme = 'tout'; rendre(1); }, 'efface-oui': () => { D = VIDE(); portraits.clear(); try { localStorage.removeItem('sizelle-famille'); } catch (e) {} va('famille'); } };
 app.addEventListener('click', (e) => { const b = e.target.closest('[data-a]'); if (!b || b.disabled) return; const [a, ...r] = b.dataset.a.split(':'); ACTIONS[a]?.(r.join(':')); });
 app.addEventListener('change', (e) => { const c = e.target.dataset.c, v = e.target.value; if (!c) return;
-  if (c === 'masque') { D.masque = e.target.checked; sauve(); } if (c === 'croissance') { moi().croissance = e.target.checked; sauve(); } if (c === 'mq') mq = v; if (c === 'ess-m') { ess.m = v; ess.i = null; } if (c === 'art-g') br.art = { g: +v, t: 0 }; if (c === 'art-t') br.art.t = +v; rendre(1); });
+  if (c === 'masque') { D.masque = e.target.checked; sauve(); } if (c === 'croissance') { moi().croissance = e.target.checked; sauve(); } if (c === 'favseul') favSeul = e.target.checked; if (c === 'mq') mq = v; if (c === 'ess-m') { ess.m = v; ess.i = null; } if (c === 'art-g') br.art = { g: +v, t: 0 }; if (c === 'art-t') br.art.t = +v; rendre(1); });
 app.addEventListener('input', (e) => { if (e.target.id === 'nom') { br.nom = e.target.value; msg = ''; $('#titre').textContent = br.nom.trim() ? 'Voici ' + br.nom.trim() : 'Qui est-ce ?'; $('#err').hidden = true; } if (e.target.id === 'val') { $('.reg').classList.remove('neuf'); apercu(); } });
 app.addEventListener('keydown', (e) => { if (e.key !== 'Enter') return; if (e.target.id === 'nom') ACTIONS['br-ok'](); if (e.target.id === 'val') ACTIONS['mes-ok'](); });
 

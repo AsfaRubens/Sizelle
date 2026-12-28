@@ -1,0 +1,31 @@
+name: Version web et iPhone
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node outils/tailles.mjs
+      - run: |
+          echo "window.SIZELLE = { depot: '${{ github.repository }}', version: 'web ${{ github.run_number }}', tailles: 'https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/tailles.json' };" > www/config.js
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: www
+      - id: pages
+        uses: actions/deploy-pages@v4

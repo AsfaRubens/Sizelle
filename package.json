@@ -1,0 +1,16 @@
+{
+  "name": "sizelle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sizelle, ma vraie taille : la bonne taille de vêtement, marque par marque.",
+  "scripts": {
+    "android": "sh outils/preparer-android.sh",
+    "ios": "sh outils/preparer-ios.sh"
+  },
+  "dependencies": {
+    "@capacitor/android": "8.7.2",
+    "@capacitor/cli": "8.7.2",
+    "@capacitor/core": "8.7.2",
+    "@capacitor/ios": "8.7.2"
+  }
+}

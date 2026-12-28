@@ -1,0 +1,16 @@
+name: Vérifier l'application iPhone
+on:
+  workflow_dispatch:
+jobs:
+  simulateur:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: node outils/tailles.mjs
+      - run: npm run ios
+      - name: Compiler pour le simulateur
+        run: xcodebuild -project ios/App/App.xcodeproj -scheme App -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO build

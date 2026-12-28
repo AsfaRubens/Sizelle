@@ -1,0 +1,881 @@
+marque,public,rayon,taille,poitrine_min,poitrine_max,taille_min,taille_max,hanches_min,hanches_max,stature_min,stature_max,pied,tete,fiabilite,source,remarque,releve
+Zara,Femme,Vêtements,XXS,80,80,58,58,86,86,,,,,Repris par un tiers,https://www.size.ly/size-chart/zara,Sites tiers : à confirmer,2026-12-27
+Zara,Femme,Vêtements,XS,82,82,62,62,90,90,,,,,Repris par un tiers,https://www.size.ly/size-chart/zara,Sites tiers : à confirmer,2026-12-27
+Zara,Femme,Vêtements,S,86,86,66,66,94,94,,,,,Repris par un tiers,https://www.size.ly/size-chart/zara,Sites tiers : à confirmer,2026-12-27
+Zara,Femme,Vêtements,M,90,90,70,70,98,98,,,,,Repris par un tiers,https://www.size.ly/size-chart/zara,Sites tiers : à confirmer,2026-12-27
+Zara,Femme,Vêtements,L,96,96,76,76,104,104,,,,,Repris par un tiers,https://www.size.ly/size-chart/zara,Sites tiers : à confirmer,2026-12-27
+Zara,Femme,Vêtements,XL,102,102,82,82,110,110,,,,,Repris par un tiers,https://www.size.ly/size-chart/zara,Sites tiers : à confirmer,2026-12-27
+Zara,Femme,Vêtements,XXL,108,108,88,88,116,116,,,,,Repris par un tiers,https://www.size.ly/size-chart/zara,Sites tiers : à confirmer,2026-12-27
+H&M,Femme,Vêtements,32,76,76,60,60,84,84,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Femme,Vêtements,34,80,80,64,64,88,88,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Femme,Vêtements,36,84,84,68,68,92,92,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Femme,Vêtements,38,88,88,72,72,96,96,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Femme,Vêtements,40,92,92,76,76,100,100,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Femme,Vêtements,42,96,96,80,80,104,104,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Femme,Vêtements,44,100,100,84,84,108,108,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Femme,Vêtements,46,104,104,88,88,112,112,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Femme,Vêtements,48,110,110,94,94,117,117,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Femme,Vêtements,50,116,116,100,100,122,122,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Femme,Vêtements,52,122,122,106,106,127,127,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Femme,Vêtements,54,128,128,112,112,132,132,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Mango,Femme,Vêtements,XXS,78,78,59,59,86,86,,,,,Site de la marque,https://shop.mango.com/rw/fr/size-guide,,2026-12-27
+Mango,Femme,Vêtements,XS,82,82,62,62,90,90,,,,,Site de la marque,https://shop.mango.com/rw/fr/size-guide,,2026-12-27
+Mango,Femme,Vêtements,S,86,86,66,66,94,94,,,,,Site de la marque,https://shop.mango.com/rw/fr/size-guide,,2026-12-27
+Mango,Femme,Vêtements,M,92,92,72,72,100,100,,,,,Site de la marque,https://shop.mango.com/rw/fr/size-guide,,2026-12-27
+Mango,Femme,Vêtements,L,98,98,78,78,106,106,,,,,Site de la marque,https://shop.mango.com/rw/fr/size-guide,,2026-12-27
+Mango,Femme,Vêtements,XL,104,104,85,85,112,112,,,,,Site de la marque,https://shop.mango.com/rw/fr/size-guide,,2026-12-27
+Mango,Femme,Vêtements,XXL,110,110,92,92,118,118,,,,,Site de la marque,https://shop.mango.com/rw/fr/size-guide,,2026-12-27
+Mango,Femme,Vêtements,1XL,116,116,99,99,124,124,,,,,Site de la marque,https://shop.mango.com/rw/fr/size-guide,,2026-12-27
+Mango,Femme,Vêtements,2XL,124,124,108,108,132,132,,,,,Site de la marque,https://shop.mango.com/rw/fr/size-guide,,2026-12-27
+Mango,Femme,Vêtements,3XL,132,132,117,117,140,140,,,,,Site de la marque,https://shop.mango.com/rw/fr/size-guide,,2026-12-27
+Mango,Femme,Vêtements,4XL,140,140,126,126,148,148,,,,,Site de la marque,https://shop.mango.com/rw/fr/size-guide,,2026-12-27
+Sézane,Femme,Vêtements,34,79,79,63,63,89,89,,,,,Site de la marque,https://www.sezane.com/eu-en/product/caro-shirt/blue-embroidery,Converti depuis des pouces,2026-12-27
+Sézane,Femme,Vêtements,36,84,84,68,68,94,94,,,,,Site de la marque,https://www.sezane.com/eu-en/product/caro-shirt/blue-embroidery,Converti depuis des pouces,2026-12-27
+Sézane,Femme,Vêtements,38,89,89,73,73,99,99,,,,,Site de la marque,https://www.sezane.com/eu-en/product/caro-shirt/blue-embroidery,Converti depuis des pouces,2026-12-27
+Sézane,Femme,Vêtements,40,94,94,78,78,104,104,,,,,Site de la marque,https://www.sezane.com/eu-en/product/caro-shirt/blue-embroidery,Converti depuis des pouces,2026-12-27
+Sézane,Femme,Vêtements,42,99,99,83,83,109,109,,,,,Site de la marque,https://www.sezane.com/eu-en/product/caro-shirt/blue-embroidery,Converti depuis des pouces,2026-12-27
+Sézane,Femme,Vêtements,44,104,104,88,88,114,114,,,,,Site de la marque,https://www.sezane.com/eu-en/product/caro-shirt/blue-embroidery,Converti depuis des pouces,2026-12-27
+Kiabi,Femme,Vêtements,34,82,82,63,63,89,89,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Femme,Vêtements,36,86,86,67,67,93,93,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Femme,Vêtements,38,90,90,71,71,97,97,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Femme,Vêtements,40,94,94,75,75,101,101,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Femme,Vêtements,42,98,98,79,79,105,105,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Femme,Vêtements,44,102,102,83,83,109,109,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Femme,Vêtements,46,106,106,87,87,113,113,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Femme,Vêtements,48,112,112,93,93,119,119,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+La Redoute,Femme,Vêtements,32,76,76,58,58,84,84,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Vêtements,34,80,80,62,62,88,88,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Vêtements,36,84,84,66,66,92,92,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Vêtements,38,88,88,70,70,96,96,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Vêtements,40,92,92,74,74,100,100,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Vêtements,42,96,96,78,78,104,104,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Vêtements,44,100,100,82,82,108,108,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Vêtements,46,104,104,86,86,112,112,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Vêtements,48,108,108,90,90,116,116,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Vêtements,50,113,113,96,96,121,121,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Vêtements,52,119,119,103,103,127,127,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Vêtements,54,125,125,109,109,133,133,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Vêtements,56,131,131,115,115,139,139,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Vêtements,58,137,137,121,121,145,145,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+ASOS,Femme,Vêtements,32,76,76,58,58,83.5,83.5,,,,,Site de la marque,https://asos.com/fr/decouvrez/taille-guide/femme,Ligne du 38 corrigée avec le second tableau de la page,2026-12-27
+ASOS,Femme,Vêtements,34,78.5,78.5,60.5,60.5,86,86,,,,,Site de la marque,https://asos.com/fr/decouvrez/taille-guide/femme,Ligne du 38 corrigée avec le second tableau de la page,2026-12-27
+ASOS,Femme,Vêtements,36,81,81,63,63,88.5,88.5,,,,,Site de la marque,https://asos.com/fr/decouvrez/taille-guide/femme,Ligne du 38 corrigée avec le second tableau de la page,2026-12-27
+ASOS,Femme,Vêtements,38,86,86,68,68,93.5,93.5,,,,,Site de la marque,https://asos.com/fr/decouvrez/taille-guide/femme,Ligne du 38 corrigée avec le second tableau de la page,2026-12-27
+ASOS,Femme,Vêtements,40,91,91,73,73,98.5,98.5,,,,,Site de la marque,https://asos.com/fr/decouvrez/taille-guide/femme,Ligne du 38 corrigée avec le second tableau de la page,2026-12-27
+ASOS,Femme,Vêtements,42,96,96,78,78,103.5,103.5,,,,,Site de la marque,https://asos.com/fr/decouvrez/taille-guide/femme,Ligne du 38 corrigée avec le second tableau de la page,2026-12-27
+ASOS,Femme,Vêtements,44,101,101,83,83,108.5,108.5,,,,,Site de la marque,https://asos.com/fr/decouvrez/taille-guide/femme,Ligne du 38 corrigée avec le second tableau de la page,2026-12-27
+ASOS,Femme,Vêtements,46,108.5,108.5,90.5,90.5,116,116,,,,,Site de la marque,https://asos.com/fr/decouvrez/taille-guide/femme,Ligne du 38 corrigée avec le second tableau de la page,2026-12-27
+ASOS,Femme,Vêtements,48,116,116,98,98,123.5,123.5,,,,,Site de la marque,https://asos.com/fr/decouvrez/taille-guide/femme,Ligne du 38 corrigée avec le second tableau de la page,2026-12-27
+ASOS,Femme,Vêtements,50,122,122,104,104,129.5,129.5,,,,,Site de la marque,https://asos.com/fr/decouvrez/taille-guide/femme,Ligne du 38 corrigée avec le second tableau de la page,2026-12-27
+ASOS,Femme,Vêtements,52,128,128,110,110,135.5,135.5,,,,,Site de la marque,https://asos.com/fr/decouvrez/taille-guide/femme,Ligne du 38 corrigée avec le second tableau de la page,2026-12-27
+ASOS,Femme,Vêtements,54,134,134,116,116,141.5,141.5,,,,,Site de la marque,https://asos.com/fr/decouvrez/taille-guide/femme,Ligne du 38 corrigée avec le second tableau de la page,2026-12-27
+Petit Bateau,Femme,Vêtements,XS,84,84,66.5,66.5,92,92,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Petit Bateau,Femme,Vêtements,S,88,88,70.8,70.8,96,96,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Petit Bateau,Femme,Vêtements,M,92,92,75,75,99.8,99.8,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Petit Bateau,Femme,Vêtements,L,96,96,79.5,79.5,103.5,103.5,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Petit Bateau,Femme,Vêtements,XL,102,102,84,84,109,109,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Petit Bateau,Femme,Vêtements,XXL,106.5,106.5,89,89,115,115,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Gap,Femme,Vêtements,34,84,84,67,67,92,92,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422835-Size_Guide_Femme_GAP.pdf,Guide non daté,2026-12-27
+Gap,Femme,Vêtements,36,87,87,70,70,95,95,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422835-Size_Guide_Femme_GAP.pdf,Guide non daté,2026-12-27
+Gap,Femme,Vêtements,38,89,89,72,72,97,97,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422835-Size_Guide_Femme_GAP.pdf,Guide non daté,2026-12-27
+Gap,Femme,Vêtements,40,92,92,75,75,100,100,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422835-Size_Guide_Femme_GAP.pdf,Guide non daté,2026-12-27
+Gap,Femme,Vêtements,42,94,94,77.5,77.5,102,102,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422835-Size_Guide_Femme_GAP.pdf,Guide non daté,2026-12-27
+Gap,Femme,Vêtements,44,98,98,81,81,106,106,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422835-Size_Guide_Femme_GAP.pdf,Guide non daté,2026-12-27
+Gap,Femme,Vêtements,46,102,102,85,85,110,110,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422835-Size_Guide_Femme_GAP.pdf,Guide non daté,2026-12-27
+Levi's,Femme,Pantalons,W23,,,61.6,61.6,83.8,83.8,,,,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602488610.aspx,,2026-12-27
+Levi's,Femme,Pantalons,W24,,,64.1,64.1,86.4,86.4,,,,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602488610.aspx,,2026-12-27
+Levi's,Femme,Pantalons,W25,,,66.7,66.7,88.9,88.9,,,,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602488610.aspx,,2026-12-27
+Levi's,Femme,Pantalons,W26,,,69.2,69.2,91.4,91.4,,,,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602488610.aspx,,2026-12-27
+Levi's,Femme,Pantalons,W27,,,71.8,71.8,94,94,,,,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602488610.aspx,,2026-12-27
+Levi's,Femme,Pantalons,W28,,,74.3,74.3,96.5,96.5,,,,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602488610.aspx,,2026-12-27
+Levi's,Femme,Pantalons,W29,,,76.8,76.8,99.1,99.1,,,,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602488610.aspx,,2026-12-27
+Levi's,Femme,Pantalons,W30,,,79.4,79.4,101.6,101.6,,,,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602488610.aspx,,2026-12-27
+Levi's,Femme,Pantalons,W31,,,83.2,83.2,105.4,105.4,,,,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602488610.aspx,,2026-12-27
+Levi's,Femme,Pantalons,W32,,,87,87,109.2,109.2,,,,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602488610.aspx,,2026-12-27
+Levi's,Femme,Pantalons,W33,,,90.8,90.8,113,113,,,,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602488610.aspx,,2026-12-27
+Levi's,Femme,Pantalons,W34,,,95.9,95.9,118.1,118.1,,,,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602488610.aspx,,2026-12-27
+Nike,Femme,Chaussures,35.5,,,,,,,,,22.1,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Nike,Femme,Chaussures,36,,,,,,,,,22.4,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Nike,Femme,Chaussures,36.5,,,,,,,,,22.9,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Nike,Femme,Chaussures,37.5,,,,,,,,,23.3,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Nike,Femme,Chaussures,38,,,,,,,,,23.7,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Nike,Femme,Chaussures,38.5,,,,,,,,,24.1,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Nike,Femme,Chaussures,39,,,,,,,,,24.6,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Nike,Femme,Chaussures,40,,,,,,,,,24.9,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Nike,Femme,Chaussures,40.5,,,,,,,,,25.4,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Nike,Femme,Chaussures,41,,,,,,,,,25.9,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Nike,Femme,Chaussures,42,,,,,,,,,26.2,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Nike,Femme,Chaussures,42.5,,,,,,,,,26.7,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Nike,Femme,Chaussures,43,,,,,,,,,27.1,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Nike,Femme,Chaussures,44,,,,,,,,,27.5,,Site de la marque,https://www.nike.com/gb/size-fit/womens-footwear,Converti depuis des pouces,2026-12-27
+Adidas,Femme,Chaussures,36,,,,,,,,,22.1,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602184310.aspx,,2026-12-27
+Adidas,Femme,Chaussures,36⅔,,,,,,,,,22.5,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602184310.aspx,,2026-12-27
+Adidas,Femme,Chaussures,37⅓,,,,,,,,,22.9,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602184310.aspx,,2026-12-27
+Adidas,Femme,Chaussures,38,,,,,,,,,23.3,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602184310.aspx,,2026-12-27
+Adidas,Femme,Chaussures,38⅔,,,,,,,,,23.8,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602184310.aspx,,2026-12-27
+Adidas,Femme,Chaussures,39⅓,,,,,,,,,24.2,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602184310.aspx,,2026-12-27
+Adidas,Femme,Chaussures,40,,,,,,,,,24.6,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602184310.aspx,,2026-12-27
+Adidas,Femme,Chaussures,40⅔,,,,,,,,,25,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602184310.aspx,,2026-12-27
+Adidas,Femme,Chaussures,41⅓,,,,,,,,,25.5,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602184310.aspx,,2026-12-27
+Adidas,Femme,Chaussures,42,,,,,,,,,25.9,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602184310.aspx,,2026-12-27
+Adidas,Femme,Chaussures,42⅔,,,,,,,,,26.3,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602184310.aspx,,2026-12-27
+Adidas,Femme,Chaussures,43⅓,,,,,,,,,26.7,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602184310.aspx,,2026-12-27
+Adidas,Femme,Chaussures,44,,,,,,,,,27.1,,Repris par un tiers,https://www.laredoute.fr/ppdp/prod-602184310.aspx,,2026-12-27
+New Balance,Femme,Chaussures,35,,,,,,,,,22,,Repris par un tiers,https://www.hardloop.co.uk/boutique/content/58-new-balance-size-chart,Les revendeurs ne donnent pas tous la même grille,2026-12-27
+New Balance,Femme,Chaussures,36,,,,,,,,,22.5,,Repris par un tiers,https://www.hardloop.co.uk/boutique/content/58-new-balance-size-chart,Les revendeurs ne donnent pas tous la même grille,2026-12-27
+New Balance,Femme,Chaussures,36.5,,,,,,,,,23,,Repris par un tiers,https://www.hardloop.co.uk/boutique/content/58-new-balance-size-chart,Les revendeurs ne donnent pas tous la même grille,2026-12-27
+New Balance,Femme,Chaussures,37,,,,,,,,,23.5,,Repris par un tiers,https://www.hardloop.co.uk/boutique/content/58-new-balance-size-chart,Les revendeurs ne donnent pas tous la même grille,2026-12-27
+New Balance,Femme,Chaussures,37.5,,,,,,,,,24,,Repris par un tiers,https://www.hardloop.co.uk/boutique/content/58-new-balance-size-chart,Les revendeurs ne donnent pas tous la même grille,2026-12-27
+New Balance,Femme,Chaussures,38,,,,,,,,,24.5,,Repris par un tiers,https://www.hardloop.co.uk/boutique/content/58-new-balance-size-chart,Les revendeurs ne donnent pas tous la même grille,2026-12-27
+New Balance,Femme,Chaussures,39,,,,,,,,,25,,Repris par un tiers,https://www.hardloop.co.uk/boutique/content/58-new-balance-size-chart,Les revendeurs ne donnent pas tous la même grille,2026-12-27
+New Balance,Femme,Chaussures,40,,,,,,,,,25.5,,Repris par un tiers,https://www.hardloop.co.uk/boutique/content/58-new-balance-size-chart,Les revendeurs ne donnent pas tous la même grille,2026-12-27
+New Balance,Femme,Chaussures,40.5,,,,,,,,,26,,Repris par un tiers,https://www.hardloop.co.uk/boutique/content/58-new-balance-size-chart,Les revendeurs ne donnent pas tous la même grille,2026-12-27
+New Balance,Femme,Chaussures,41,,,,,,,,,26.5,,Repris par un tiers,https://www.hardloop.co.uk/boutique/content/58-new-balance-size-chart,Les revendeurs ne donnent pas tous la même grille,2026-12-27
+New Balance,Femme,Chaussures,41.5,,,,,,,,,27,,Repris par un tiers,https://www.hardloop.co.uk/boutique/content/58-new-balance-size-chart,Les revendeurs ne donnent pas tous la même grille,2026-12-27
+New Balance,Femme,Chaussures,42.5,,,,,,,,,27.5,,Repris par un tiers,https://www.hardloop.co.uk/boutique/content/58-new-balance-size-chart,Les revendeurs ne donnent pas tous la même grille,2026-12-27
+New Balance,Femme,Chaussures,43,,,,,,,,,28,,Repris par un tiers,https://www.hardloop.co.uk/boutique/content/58-new-balance-size-chart,Les revendeurs ne donnent pas tous la même grille,2026-12-27
+Converse,Femme,Chaussures,35,,,,,,,,,22,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Converse,Femme,Chaussures,36,,,,,,,,,22.5,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Converse,Femme,Chaussures,36.5,,,,,,,,,23,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Converse,Femme,Chaussures,37,,,,,,,,,23.5,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Converse,Femme,Chaussures,37.5,,,,,,,,,24,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Converse,Femme,Chaussures,38,,,,,,,,,24.3,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Converse,Femme,Chaussures,39,,,,,,,,,24.6,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Converse,Femme,Chaussures,39.5,,,,,,,,,25,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Converse,Femme,Chaussures,40,,,,,,,,,25.5,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Converse,Femme,Chaussures,41,,,,,,,,,26,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Converse,Femme,Chaussures,41.5,,,,,,,,,26.5,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Converse,Femme,Chaussures,42,,,,,,,,,27,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Converse,Femme,Chaussures,42.5,,,,,,,,,27.5,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Converse,Femme,Chaussures,43,,,,,,,,,28,,Site de la marque,https://www.converse.com/fr/size-chart-guide?id=women&modal=false,Le 38 et le 39 ont la même longueur sur le site : départagés ici de quelques millimètres,2026-12-27
+Veja,Femme,Chaussures,35,,,,,,,,,22,,Site de la marque,https://veja-store.com/en_mc/sizeguide,,2026-12-27
+Veja,Femme,Chaussures,36,,,,,,,,,22.6,,Site de la marque,https://veja-store.com/en_mc/sizeguide,,2026-12-27
+Veja,Femme,Chaussures,37,,,,,,,,,23.3,,Site de la marque,https://veja-store.com/en_mc/sizeguide,,2026-12-27
+Veja,Femme,Chaussures,37.5,,,,,,,,,23.7,,Site de la marque,https://veja-store.com/en_mc/sizeguide,,2026-12-27
+Veja,Femme,Chaussures,38,,,,,,,,,24,,Site de la marque,https://veja-store.com/en_mc/sizeguide,,2026-12-27
+Veja,Femme,Chaussures,38.5,,,,,,,,,24.3,,Site de la marque,https://veja-store.com/en_mc/sizeguide,,2026-12-27
+Veja,Femme,Chaussures,39,,,,,,,,,24.6,,Site de la marque,https://veja-store.com/en_mc/sizeguide,,2026-12-27
+Veja,Femme,Chaussures,40,,,,,,,,,25.3,,Site de la marque,https://veja-store.com/en_mc/sizeguide,,2026-12-27
+Veja,Femme,Chaussures,41,,,,,,,,,26,,Site de la marque,https://veja-store.com/en_mc/sizeguide,,2026-12-27
+Veja,Femme,Chaussures,42,,,,,,,,,26.6,,Site de la marque,https://veja-store.com/en_mc/sizeguide,,2026-12-27
+Veja,Femme,Chaussures,43,,,,,,,,,27.3,,Site de la marque,https://veja-store.com/en_mc/sizeguide,,2026-12-27
+Birkenstock,Adulte,Chaussures,35,,,,,,,,,22.3,,Site de la marque,https://www.birkenstock.com/ca-fr/product-info-overlay-sizeName.html,Milieu de chaque pointure (la marque donne la longueur maximale),2026-12-27
+Birkenstock,Adulte,Chaussures,36,,,,,,,,,22.8,,Site de la marque,https://www.birkenstock.com/ca-fr/product-info-overlay-sizeName.html,Milieu de chaque pointure (la marque donne la longueur maximale),2026-12-27
+Birkenstock,Adulte,Chaussures,37,,,,,,,,,23.6,,Site de la marque,https://www.birkenstock.com/ca-fr/product-info-overlay-sizeName.html,Milieu de chaque pointure (la marque donne la longueur maximale),2026-12-27
+Birkenstock,Adulte,Chaussures,38,,,,,,,,,24.3,,Site de la marque,https://www.birkenstock.com/ca-fr/product-info-overlay-sizeName.html,Milieu de chaque pointure (la marque donne la longueur maximale),2026-12-27
+Birkenstock,Adulte,Chaussures,39,,,,,,,,,24.8,,Site de la marque,https://www.birkenstock.com/ca-fr/product-info-overlay-sizeName.html,Milieu de chaque pointure (la marque donne la longueur maximale),2026-12-27
+Birkenstock,Adulte,Chaussures,40,,,,,,,,,25.6,,Site de la marque,https://www.birkenstock.com/ca-fr/product-info-overlay-sizeName.html,Milieu de chaque pointure (la marque donne la longueur maximale),2026-12-27
+Birkenstock,Adulte,Chaussures,41,,,,,,,,,26.3,,Site de la marque,https://www.birkenstock.com/ca-fr/product-info-overlay-sizeName.html,Milieu de chaque pointure (la marque donne la longueur maximale),2026-12-27
+Birkenstock,Adulte,Chaussures,42,,,,,,,,,26.8,,Site de la marque,https://www.birkenstock.com/ca-fr/product-info-overlay-sizeName.html,Milieu de chaque pointure (la marque donne la longueur maximale),2026-12-27
+Birkenstock,Adulte,Chaussures,43,,,,,,,,,27.5,,Site de la marque,https://www.birkenstock.com/ca-fr/product-info-overlay-sizeName.html,Milieu de chaque pointure (la marque donne la longueur maximale),2026-12-27
+Dr. Martens,Adulte,Chaussures,36,,,,,,,,,22,,Site de la marque,https://www.drmartens.com/eu/en_eu/shoe-size-guide,,2026-12-27
+Dr. Martens,Adulte,Chaussures,37,,,,,,,,,23,,Site de la marque,https://www.drmartens.com/eu/en_eu/shoe-size-guide,,2026-12-27
+Dr. Martens,Adulte,Chaussures,38,,,,,,,,,24,,Site de la marque,https://www.drmartens.com/eu/en_eu/shoe-size-guide,,2026-12-27
+Dr. Martens,Adulte,Chaussures,39,,,,,,,,,25,,Site de la marque,https://www.drmartens.com/eu/en_eu/shoe-size-guide,,2026-12-27
+Dr. Martens,Adulte,Chaussures,40,,,,,,,,,25.5,,Site de la marque,https://www.drmartens.com/eu/en_eu/shoe-size-guide,,2026-12-27
+Dr. Martens,Adulte,Chaussures,41,,,,,,,,,26,,Site de la marque,https://www.drmartens.com/eu/en_eu/shoe-size-guide,,2026-12-27
+Dr. Martens,Adulte,Chaussures,42,,,,,,,,,27,,Site de la marque,https://www.drmartens.com/eu/en_eu/shoe-size-guide,,2026-12-27
+Dr. Martens,Adulte,Chaussures,43,,,,,,,,,28,,Site de la marque,https://www.drmartens.com/eu/en_eu/shoe-size-guide,,2026-12-27
+Decathlon,Femme,Hauts,XXS,80,83,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,Taille et hanches à compléter,2026-12-27
+Decathlon,Femme,Hauts,XS,84,87,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,Taille et hanches à compléter,2026-12-27
+Decathlon,Femme,Hauts,S,88,91,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,Taille et hanches à compléter,2026-12-27
+Decathlon,Femme,Hauts,M,92,95,70,73,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,Taille et hanches à compléter,2026-12-27
+Decathlon,Femme,Hauts,L,96,103,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,Taille et hanches à compléter,2026-12-27
+Decathlon,Femme,Hauts,XL,104,113,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,Taille et hanches à compléter,2026-12-27
+Decathlon,Femme,Hauts,XXL,114,123,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,Taille et hanches à compléter,2026-12-27
+Celio,Homme,Hauts,XS,80,84,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Celio,Homme,Hauts,S,88,92,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Celio,Homme,Hauts,M,96,100,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Celio,Homme,Hauts,L,104,108,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Celio,Homme,Hauts,XL,112,116,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Celio,Homme,Hauts,XXL,120,124,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Celio,Homme,Hauts,3XL,128,132,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Homme,Hauts,XS,80,84,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Homme,Hauts,S,88,92,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Homme,Hauts,M,96,100,84,88,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Homme,Hauts,L,104,108,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Homme,Hauts,XL,112,116,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+H&M,Homme,Hauts,XXL,120,124,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Homme,Hauts,XS,86,86,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Homme,Hauts,S,90,90,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Homme,Hauts,M,96,102,76,80,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Homme,Hauts,L,104,108,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Homme,Hauts,XL,112,116,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Homme,Hauts,XXL,120,124,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Homme,Hauts,3XL,128,132,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Homme,Hauts,4XL,136,140,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Homme,Hauts,5XL,144,148,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Kiabi,Homme,Hauts,7XL,160,164,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Hauts,XS,85,91,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Hauts,S,91,97,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Hauts,M,97,103,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Hauts,L,103,110,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Hauts,XL,110,118,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Hauts,XXL,118,125,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Vestes,44,88,88,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Vestes,46,92,92,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Vestes,48,96,96,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Vestes,50,100,100,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Vestes,52,104,104,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Vestes,54,108,108,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Vestes,56,112,112,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Vestes,58,116,116,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Vestes,60,120,120,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Jules,Homme,Vestes,62,124,124,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Decathlon,Homme,Hauts,XS,84,87,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Decathlon,Homme,Hauts,S,88,91,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Decathlon,Homme,Hauts,M,92,95,78,81,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Decathlon,Homme,Hauts,L,96,103,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Decathlon,Homme,Hauts,XL,104,113,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Decathlon,Homme,Hauts,XXL,114,123,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Decathlon,Homme,Hauts,3XL,124,135,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Decathlon,Homme,Hauts,4XL,136,146,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Decathlon,Homme,Hauts,5XL,147,159,,,,,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-xs-s-m-l-xl-xxl-correspondance,,2026-12-27
+Gap,Homme,Hauts,XS,89,91,,,,,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422838-Size_Guide_Homme_HAUTS_GAP.pdf,Guide non daté,2026-12-27
+Gap,Homme,Hauts,S,94,97,,,,,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422838-Size_Guide_Homme_HAUTS_GAP.pdf,Guide non daté,2026-12-27
+Gap,Homme,Hauts,M,99,104,,,,,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422838-Size_Guide_Homme_HAUTS_GAP.pdf,Guide non daté,2026-12-27
+Gap,Homme,Hauts,L,107,112,,,,,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422838-Size_Guide_Homme_HAUTS_GAP.pdf,Guide non daté,2026-12-27
+Gap,Homme,Hauts,XL,114,122,,,,,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422838-Size_Guide_Homme_HAUTS_GAP.pdf,Guide non daté,2026-12-27
+Gap,Homme,Hauts,XXL,124,132,,,,,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422838-Size_Guide_Homme_HAUTS_GAP.pdf,Guide non daté,2026-12-27
+Gap,Homme,Hauts,XXXL,140,140,,,,,,,,,Repris par un tiers,https://cedex.it.showroomprive.com/v2/images_content_split/147878%5Cguide%5C0%5C422838-Size_Guide_Homme_HAUTS_GAP.pdf,Guide non daté,2026-12-27
+Urban Outfitters,Femme,Robes et hauts,XXS (32),79.5,79.5,60.5,60.5,84,84,,,,,Site de la marque,https://www.urbanoutfitters.com/fr-fr/help/size-charts,,2026-12-27
+Urban Outfitters,Femme,Robes et hauts,XS (34),82,82,63,63,86.5,86.5,,,,,Site de la marque,https://www.urbanoutfitters.com/fr-fr/help/size-charts,,2026-12-27
+Urban Outfitters,Femme,Robes et hauts,S (36-38),87,87,68,68,91.5,91.5,,,,,Site de la marque,https://www.urbanoutfitters.com/fr-fr/help/size-charts,,2026-12-27
+Urban Outfitters,Femme,Robes et hauts,M (40-42),92,92,73,73,96.5,96.5,,,,,Site de la marque,https://www.urbanoutfitters.com/fr-fr/help/size-charts,,2026-12-27
+Urban Outfitters,Femme,Robes et hauts,L (42-44),97,97,78,78,101.5,101.5,,,,,Site de la marque,https://www.urbanoutfitters.com/fr-fr/help/size-charts,,2026-12-27
+Urban Outfitters,Femme,Robes et hauts,XL (46),102,102,83,83,106.5,106.5,,,,,Site de la marque,https://www.urbanoutfitters.com/fr-fr/help/size-charts,,2026-12-27
+Urban Outfitters,Homme,Hauts,XXS,80,80,,,,,,,,,Site de la marque,https://www.urbanoutfitters.com/fr-fr/help/size-charts,,2026-12-27
+Urban Outfitters,Homme,Hauts,XS,86,86,,,,,,,,,Site de la marque,https://www.urbanoutfitters.com/fr-fr/help/size-charts,,2026-12-27
+Urban Outfitters,Homme,Hauts,S,92,92,,,,,,,,,Site de la marque,https://www.urbanoutfitters.com/fr-fr/help/size-charts,,2026-12-27
+Urban Outfitters,Homme,Hauts,M,98,98,,,,,,,,,Site de la marque,https://www.urbanoutfitters.com/fr-fr/help/size-charts,,2026-12-27
+Urban Outfitters,Homme,Hauts,L,104,104,,,,,,,,,Site de la marque,https://www.urbanoutfitters.com/fr-fr/help/size-charts,,2026-12-27
+Urban Outfitters,Homme,Hauts,XL,110,110,,,,,,,,,Site de la marque,https://www.urbanoutfitters.com/fr-fr/help/size-charts,,2026-12-27
+Vans,Adulte,Hauts,XXS,76,79,56,58,84,86,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Hauts,XS,79,81,58,61,86,89,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Hauts,S,84,86,64,66,91,94,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Hauts,M,89,91,69,71,97,99,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Hauts,L,95,99,75,79,103,107,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Hauts,XL,103,107,83,86,110,114,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Hauts,XXL,112,117,93,99,119,124,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Pantalons,22,,,56,57,84,85,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Pantalons,23,,,57,58.5,85,86.5,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Pantalons,24,,,59.5,61,87.5,89,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Pantalons,25,,,62,63.5,90,91.5,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Pantalons,26,,,65,66,92.5,94,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Pantalons,27,,,67.5,68.5,95,96.5,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Pantalons,28,,,70,71,98,99,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Pantalons,29,,,73.5,75,100.5,103,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Pantalons,30,,,76,78.5,104,106.5,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Pantalons,32,,,80,82.5,108,110.5,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Pantalons,34,,,84,86.5,112,114.5,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Pantalons,36,,,90,92.5,117,119.5,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Pantalons,38,,,96.5,99,122,124.5,,,,,À confirmer,https://www.vans.com/fr-fr/aide/tableau-des-tailles,Public à confirmer : ces mesures ressemblent à une grille femme,2026-12-27
+Vans,Adulte,Chaussures,34.5,,,,,,,,,21.5,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,35,,,,,,,,,22,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,36,,,,,,,,,22.5,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,36.5,,,,,,,,,23,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,37,,,,,,,,,23.5,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,38,,,,,,,,,24,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,38.5,,,,,,,,,24.5,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,39,,,,,,,,,25,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,40,,,,,,,,,25.5,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,40.5,,,,,,,,,26,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,41,,,,,,,,,26.5,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,42,,,,,,,,,27,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,42.5,,,,,,,,,27.5,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,43,,,,,,,,,28,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,44,,,,,,,,,28.5,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,44.5,,,,,,,,,29,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,45,,,,,,,,,29.5,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,46,,,,,,,,,30,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,47,,,,,,,,,31,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,48,,,,,,,,,32,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,49,,,,,,,,,33,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chaussures,50,,,,,,,,,34,,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chapeaux,TU,,,,,,,,,,57,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chapeaux,S/M,,,,,,,,,,58,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Adulte,Chapeaux,L/XL,,,,,,,,,,60,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+Vans,Enfant,Chapeaux,TU,,,,,,,,,,54,Site de la marque,https://www.vans.com/fr-fr/aide/tableau-des-tailles,,2026-12-27
+La Redoute,Homme,Vestes,42,81,84,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Vestes,44,85,88,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Vestes,46,89,92,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Vestes,48,93,96,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Vestes,50,97,100,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Vestes,52,101,104,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Vestes,54,105,108,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Vestes,56,109,112,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Vestes,58,113,116,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Vestes,60,117,120,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Vestes,62,121,124,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Vestes,64,125,128,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Chemises,XS,81,86,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Chemises,S,87,92,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Chemises,M,93,98,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Chemises,L,99,104,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Chemises,XL,105,112,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Chemises,2XL,113,120,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Chemises,3XL,121,128,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Hauts,XS,73,80,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Hauts,S,81,88,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Hauts,M,89,96,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Hauts,L,97,104,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Hauts,XL,105,112,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Hauts,XXL,113,120,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Hauts,XXXL,121,128,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Hauts,XXXXL,129,136,,,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,34,,,69,72,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,36,,,73,76,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,38,,,77,80,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,40,,,81,84,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,42,,,85,88,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,44,,,89,92,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,46,,,93,96,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,48,,,97,100,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,50,,,101,104,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,52,,,105,108,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,54,,,109,112,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,56,,,113,116,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,58,,,117,120,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,60,,,121,124,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,62,,,125,128,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,64,,,129,132,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Homme,Pantalons,66,,,133,136,,,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Gaines et panties,65,,,63,67,90,94,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Gaines et panties,70,,,68,72,94,98,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Gaines et panties,75,,,73,77,98,102,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Gaines et panties,80,,,78,82,102,106,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Gaines et panties,85,,,83,87,106,110,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Gaines et panties,90,,,88,92,110,114,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Gaines et panties,95,,,93,97,114,118,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Gaines et panties,100,,,98,102,118,122,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Gaines et panties,105,,,103,107,122,126,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Femme,Gaines et panties,110,,,108,112,126,130,,,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Bébé,Vêtements,Prématuré,,,,,,,45,45,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Bébé,Vêtements,Naissance,,,,,,,50,50,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Bébé,Vêtements,1 mois,,,,,,,54,54,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Bébé,Vêtements,3 mois,,,,,,,60,60,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Bébé,Vêtements,6 mois,,,,,,,67,67,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Bébé,Vêtements,9 mois,,,,,,,71,71,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Bébé,Vêtements,12 mois,,,,,,,74,74,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Bébé,Vêtements,18 mois,,,,,,,81,81,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Bébé,Vêtements,24 mois,,,,,,,86,86,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Enfant,Vêtements,2 ans,51,51,48,48,54,54,83,89,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Enfant,Vêtements,3 ans,53,53,50,50,56,56,90,97,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Enfant,Vêtements,4 ans,55,55,51,51,58,58,98,104,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Enfant,Vêtements,5 ans,56,56,52,52,60,60,105,110,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Fille,Vêtements,6 ans,58,58,53,53,63,63,111,116,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Fille,Vêtements,7 ans,60,60,54,54,66,66,117,122,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Fille,Vêtements,8 ans,63,63,57,57,69,69,123,128,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Fille,Vêtements,9 ans,66,66,58,58,73,73,129,134,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Fille,Vêtements,10 ans,69,69,60,60,76,76,135,140,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Fille,Vêtements,12 ans (144),73,73,61,61,79,79,141,146,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Fille,Vêtements,12 ans (150),78,78,63,63,84,84,147,152,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Fille,Vêtements,14 ans,83,83,65,65,89,89,153,158,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Fille,Vêtements,16 ans,86,86,67,67,93,93,159,164,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Fille,Vêtements,18 ans,88,88,69,69,95,95,165,170,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Garçon,Vêtements,6 ans,58,58,53,53,62,62,111,116,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Garçon,Vêtements,7 ans,60,60,54,54,65,65,117,122,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Garçon,Vêtements,8 ans,63,63,57,57,68,68,123,128,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Garçon,Vêtements,9 ans,66,66,59,59,71,71,129,134,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Garçon,Vêtements,10 ans,69,69,61,61,74,74,135,140,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Garçon,Vêtements,12 ans (144),72,72,63,63,77,77,141,146,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Garçon,Vêtements,12 ans (150),76,76,66,66,81,81,147,152,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Garçon,Vêtements,14 ans,84,84,71,71,88,88,153,164,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Garçon,Vêtements,16 ans,90,90,76,76,94,94,165,176,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+La Redoute,Garçon,Vêtements,18 ans,93,93,78,78,96,96,177,182,,,Site de la marque,https://www.laredoute.fr/sizeguide.aspx,,2026-12-27
+Petit Bateau,Fille,Vêtements,2 ans,50,50,48,48,53,53,86,86,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Fille,Vêtements,3 ans,52,52,50,50,55,55,95,95,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Fille,Vêtements,4 ans,54,54,52,52,57,57,104,104,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Fille,Vêtements,5 ans,56,56,53.5,53.5,60,60,110,110,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Fille,Vêtements,6 ans,58,58,55,55,63,63,116,116,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Fille,Vêtements,8 ans,64,64,57,57,69,69,128,128,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Fille,Vêtements,10 ans,70,70,61,61,75,75,140,140,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Fille,Vêtements,12 ans,78,78,65,65,84,84,152,152,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Fille,Vêtements,14 ans,83,83,67,67,89,89,158,158,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Fille,Vêtements,16 ans,85,85,69,69,93,93,164,164,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Garçon,Vêtements,2 ans,50,50,48,48,53,53,86,86,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Garçon,Vêtements,3 ans,52,52,50,50,55,55,95,95,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Garçon,Vêtements,4 ans,54,54,52,52,57,57,104,104,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Garçon,Vêtements,5 ans,56,56,53.5,53.5,59,59,110,110,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Garçon,Vêtements,6 ans,58,58,55,55,61,61,116,116,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Garçon,Vêtements,8 ans,63,63,57,57,68,68,128,128,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Garçon,Vêtements,10 ans,68,68,61,61,77,77,140,140,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Garçon,Vêtements,12 ans,75,75,66,66,81,81,152,152,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Garçon,Vêtements,14 ans,85,85,71,71,88,88,164,164,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Garçon,Vêtements,16 ans,90,90,75,75,94,94,176,176,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Jacadi,Enfant,Vêtements,2 ans,,,,,,,88,88,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Jacadi,Enfant,Vêtements,3 ans,,,,,,,96,96,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Jacadi,Enfant,Vêtements,4 ans,,,,,,,104,104,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Jacadi,Enfant,Vêtements,5 ans,,,,,,,110,110,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Jacadi,Enfant,Vêtements,6 ans,,,,,,,116,116,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Jacadi,Enfant,Vêtements,7 ans,,,,,,,122,122,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Jacadi,Enfant,Vêtements,8 ans,,,,,,,128,128,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Jacadi,Enfant,Vêtements,10 ans,,,,,,,140,140,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Jacadi,Enfant,Vêtements,12 ans,,,,,,,152,152,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Enfant,Vêtements,2 ans,,,,,,,86,86,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Enfant,Vêtements,3 ans,,,,,,,97,97,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Enfant,Vêtements,4 ans,,,,,,,104,104,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Enfant,Vêtements,5 ans,,,,,,,110,110,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Enfant,Vêtements,6 ans,,,,,,,116,116,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Enfant,Vêtements,7 ans,,,,,,,122,122,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Enfant,Vêtements,8 ans,,,,,,,128,128,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Enfant,Vêtements,9 ans,,,,,,,134,134,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Enfant,Vêtements,10 ans,,,,,,,140,140,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Enfant,Vêtements,12 ans,,,,,,,152,152,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Fille,Vêtements,14 ans,,,,,,,158,158,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Fille,Vêtements,16 ans,,,,,,,164,164,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Garçon,Vêtements,14 ans,,,,,,,164,164,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Vertbaudet,Garçon,Vêtements,16 ans,,,,,,,174,174,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Enfant,Vêtements,2 ans,,,,,,,83,89,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Enfant,Vêtements,3 ans,,,,,,,90,97,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Enfant,Vêtements,4 ans,,,,,,,98,107,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Enfant,Vêtements,5 ans,,,,,,,108,113,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Enfant,Vêtements,6 ans,,,,,,,114,119,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Enfant,Vêtements,7 ans,,,,,,,120,125,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Enfant,Vêtements,8 ans,64,64,,,,,126,131,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Enfant,Vêtements,9 ans,,,,,,,132,137,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Enfant,Vêtements,10 ans,70,70,,,,,138,143,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Garçon,Vêtements,12 ans,75,78.5,64,66,80,82,145,155,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Garçon,Vêtements,14 ans,82,85.5,68,70,84,86,156,168,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Garçon,Vêtements,16 ans,89,92.5,72,74,88,90,169,175,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Fille,Vêtements,12 ans,78,78,60,60,85,85,153,156,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Fille,Vêtements,14 ans,82,82,63,63,89,89,159,164,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Kiabi,Fille,Vêtements,16 ans,86,86,67,67,93,93,165,170,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Okaïdi et Obaïbi,Enfant,Vêtements,2 ans,,,,,,,80,86,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Okaïdi et Obaïbi,Enfant,Vêtements,3 ans,,,,,,,86,98,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Okaïdi et Obaïbi,Enfant,Vêtements,4 ans,,,,,,,98,104,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Okaïdi et Obaïbi,Enfant,Vêtements,5 ans,,,,,,,104,110,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Okaïdi et Obaïbi,Enfant,Vêtements,6 ans,,,,,,,110,116,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Okaïdi et Obaïbi,Enfant,Vêtements,7 ans,,,,,,,116,122,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Okaïdi et Obaïbi,Enfant,Vêtements,8 ans,,,,,,,122,128,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Okaïdi et Obaïbi,Enfant,Vêtements,9 ans,,,,,,,128,134,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Okaïdi et Obaïbi,Enfant,Vêtements,10 ans,,,,,,,134,140,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Okaïdi et Obaïbi,Enfant,Vêtements,12 ans,,,,,,,140,152,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Okaïdi et Obaïbi,Fille,Vêtements,14 ans,,,,,,,152,158,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Okaïdi et Obaïbi,Garçon,Vêtements,14 ans,,,,,,,152,164,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-enfant-guide-2-16-ans,,2026-12-27
+Petit Bateau,Bébé,Vêtements,Prématuré,,,,,,,47,47,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Petit Bateau,Bébé,Vêtements,Naissance,,,,,,,50,50,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Petit Bateau,Bébé,Vêtements,1 mois,,,,,,,54,54,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Petit Bateau,Bébé,Vêtements,3 mois,,,,,,,60,60,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Petit Bateau,Bébé,Vêtements,6 mois,,,,,,,67,67,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Petit Bateau,Bébé,Vêtements,9 mois,,,,,,,71,71,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Petit Bateau,Bébé,Vêtements,12 mois,,,,,,,74,74,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Petit Bateau,Bébé,Vêtements,18 mois,,,,,,,81,81,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Petit Bateau,Bébé,Vêtements,24 mois,,,,,,,86,86,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Petit Bateau,Bébé,Vêtements,36 mois,,,,,,,95,95,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Jacadi,Bébé,Vêtements,Naissance,,,,,,,50,50,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Jacadi,Bébé,Vêtements,1 mois,,,,,,,54,54,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Jacadi,Bébé,Vêtements,3 mois,,,,,,,60,60,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Jacadi,Bébé,Vêtements,6 mois,,,,,,,67,67,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Jacadi,Bébé,Vêtements,12 mois,,,,,,,74,74,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Jacadi,Bébé,Vêtements,18 mois,,,,,,,81,81,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Jacadi,Bébé,Vêtements,24 mois,,,,,,,88,88,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Jacadi,Bébé,Vêtements,36 mois,,,,,,,96,96,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Okaïdi et Obaïbi,Bébé,Vêtements,Prématuré,,,,,,,45,45,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Okaïdi et Obaïbi,Bébé,Vêtements,Naissance,,,,,,,50,50,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Okaïdi et Obaïbi,Bébé,Vêtements,1 mois,,,,,,,53,53,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Okaïdi et Obaïbi,Bébé,Vêtements,3 mois,,,,,,,59,59,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Okaïdi et Obaïbi,Bébé,Vêtements,6 mois,,,,,,,68,68,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Okaïdi et Obaïbi,Bébé,Vêtements,9 mois,,,,,,,71,71,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Okaïdi et Obaïbi,Bébé,Vêtements,12 mois,,,,,,,74,74,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Okaïdi et Obaïbi,Bébé,Vêtements,18 mois,,,,,,,80,80,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Okaïdi et Obaïbi,Bébé,Vêtements,24 mois,,,,,,,86,86,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Okaïdi et Obaïbi,Bébé,Vêtements,36 mois,,,,,,,98,98,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Kiabi,Bébé,Vêtements,Prématuré,,,,,,,44,44,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,"Nouvelle grille ; une ancienne circule encore, plus petite",2026-12-27
+Kiabi,Bébé,Vêtements,Naissance,,,,,,,50,50,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,"Nouvelle grille ; une ancienne circule encore, plus petite",2026-12-27
+Kiabi,Bébé,Vêtements,1 mois,,,,,,,56,56,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,"Nouvelle grille ; une ancienne circule encore, plus petite",2026-12-27
+Kiabi,Bébé,Vêtements,3 mois,,,,,,,62,62,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,"Nouvelle grille ; une ancienne circule encore, plus petite",2026-12-27
+Kiabi,Bébé,Vêtements,6 mois,,,,,,,68,68,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,"Nouvelle grille ; une ancienne circule encore, plus petite",2026-12-27
+Kiabi,Bébé,Vêtements,9 mois,,,,,,,74,74,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,"Nouvelle grille ; une ancienne circule encore, plus petite",2026-12-27
+Kiabi,Bébé,Vêtements,12 mois,,,,,,,80,80,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,"Nouvelle grille ; une ancienne circule encore, plus petite",2026-12-27
+Kiabi,Bébé,Vêtements,18 mois,,,,,,,86,86,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,"Nouvelle grille ; une ancienne circule encore, plus petite",2026-12-27
+Kiabi,Bébé,Vêtements,24 mois,,,,,,,92,92,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,"Nouvelle grille ; une ancienne circule encore, plus petite",2026-12-27
+Kiabi,Bébé,Vêtements,36 mois,,,,,,,98,98,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,"Nouvelle grille ; une ancienne circule encore, plus petite",2026-12-27
+Vertbaudet,Bébé,Vêtements,Prématuré,,,,,,,45,45,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Vertbaudet,Bébé,Vêtements,Naissance,,,,,,,50,50,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Vertbaudet,Bébé,Vêtements,1 mois,,,,,,,54,54,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Vertbaudet,Bébé,Vêtements,3 mois,,,,,,,60,60,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Vertbaudet,Bébé,Vêtements,6 mois,,,,,,,67,67,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Vertbaudet,Bébé,Vêtements,9 mois,,,,,,,71,71,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Vertbaudet,Bébé,Vêtements,12 mois,,,,,,,74,74,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Vertbaudet,Bébé,Vêtements,18 mois,,,,,,,81,81,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Vertbaudet,Bébé,Vêtements,24 mois,,,,,,,86,86,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Vertbaudet,Bébé,Vêtements,36 mois,,,,,,,97,97,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+DPAM,Bébé,Vêtements,Naissance,,,,,,,50,50,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+DPAM,Bébé,Vêtements,1 mois,,,,,,,53,53,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+DPAM,Bébé,Vêtements,3 mois,,,,,,,59,59,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+DPAM,Bébé,Vêtements,6 mois,,,,,,,68,68,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+DPAM,Bébé,Vêtements,9 mois,,,,,,,71,71,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+DPAM,Bébé,Vêtements,12 mois,,,,,,,74,74,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+DPAM,Bébé,Vêtements,18 mois,,,,,,,80,80,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+DPAM,Bébé,Vêtements,24 mois,,,,,,,86,86,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+DPAM,Bébé,Vêtements,36 mois,,,,,,,92,92,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Sergent Major,Bébé,Vêtements,Naissance,,,,,,,50,50,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Sergent Major,Bébé,Vêtements,1 mois,,,,,,,53,53,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Sergent Major,Bébé,Vêtements,3 mois,,,,,,,59,59,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Sergent Major,Bébé,Vêtements,6 mois,,,,,,,68,68,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Sergent Major,Bébé,Vêtements,9 mois,,,,,,,71,71,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Sergent Major,Bébé,Vêtements,12 mois,,,,,,,74,74,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Sergent Major,Bébé,Vêtements,18 mois,,,,,,,80,80,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Sergent Major,Bébé,Vêtements,24 mois,,,,,,,86,86,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Sergent Major,Bébé,Vêtements,36 mois,,,,,,,92,92,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Tape à l'œil,Bébé,Vêtements,Prématuré,,,,,,,45,45,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Tape à l'œil,Bébé,Vêtements,Naissance,,,,,,,50,50,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Tape à l'œil,Bébé,Vêtements,1 mois,,,,,,,53,53,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Tape à l'œil,Bébé,Vêtements,3 mois,,,,,,,59,59,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Tape à l'œil,Bébé,Vêtements,6 mois,,,,,,,68,68,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Tape à l'œil,Bébé,Vêtements,9 mois,,,,,,,71,71,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Tape à l'œil,Bébé,Vêtements,12 mois,,,,,,,74,74,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Tape à l'œil,Bébé,Vêtements,18 mois,,,,,,,80,80,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Tape à l'œil,Bébé,Vêtements,24 mois,,,,,,,86,86,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Tape à l'œil,Bébé,Vêtements,36 mois,,,,,,,98,98,,,Repris par un tiers,https://www.avis-parents.com/tests-avis/taille-vetement-bebe/,,2026-12-27
+Promod,Femme,Vêtements,34,80,84,60,65,86,90,,,,,Site de la marque,https://www.promod.fr/fr-fr/aide/guide-tailles/,,2026-12-27
+Promod,Femme,Vêtements,36,84,88,65,70,90,94,,,,,Site de la marque,https://www.promod.fr/fr-fr/aide/guide-tailles/,,2026-12-27
+Promod,Femme,Vêtements,38,88,92,70,75,94,98,,,,,Site de la marque,https://www.promod.fr/fr-fr/aide/guide-tailles/,,2026-12-27
+Promod,Femme,Vêtements,40,92,96,75,80,98,102,,,,,Site de la marque,https://www.promod.fr/fr-fr/aide/guide-tailles/,,2026-12-27
+Promod,Femme,Vêtements,42,96,100,80,85,102,106,,,,,Repris par un tiers,https://lamodecestvous.com/promod-avis-guide-tailles-qualite-2026/,,2026-12-27
+Promod,Femme,Vêtements,44,100,105,85,91,106,111,,,,,Repris par un tiers,https://lamodecestvous.com/promod-avis-guide-tailles-qualite-2026/,,2026-12-27
+Promod,Femme,Vêtements,46,105,111,91,97,111,116,,,,,Repris par un tiers,https://lamodecestvous.com/promod-avis-guide-tailles-qualite-2026/,,2026-12-27
+Promod,Femme,Vêtements,48,111,117,97,103,116,121,,,,,Repris par un tiers,https://lamodecestvous.com/promod-avis-guide-tailles-qualite-2026/,,2026-12-27
+Maje,Femme,Vêtements,0 (34),82,82,62,62,90,90,,,,,Site de la marque,https://global.maje.com/en/size-guide-for-clothes/sizeGuide_Clothes.html,,2026-12-27
+Maje,Femme,Vêtements,1 (36),86,86,66,66,94,94,,,,,Site de la marque,https://global.maje.com/en/size-guide-for-clothes/sizeGuide_Clothes.html,,2026-12-27
+Maje,Femme,Vêtements,2 (38),90,90,70,70,98,98,,,,,Site de la marque,https://global.maje.com/en/size-guide-for-clothes/sizeGuide_Clothes.html,,2026-12-27
+Maje,Femme,Vêtements,3 (40),92,92,76,76,104,104,,,,,Site de la marque,https://global.maje.com/en/size-guide-for-clothes/sizeGuide_Clothes.html,,2026-12-27
+Maje,Femme,Vêtements,4 (42),96,96,82,82,110,110,,,,,Site de la marque,https://global.maje.com/en/size-guide-for-clothes/sizeGuide_Clothes.html,,2026-12-27
+Sandro,Femme,Vêtements,34,82,82,64,64,88,88,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Femme,Vêtements,36,86,86,68,68,92,92,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Femme,Vêtements,38,90,90,72,72,96,96,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Femme,Vêtements,40,94,94,76,76,100,100,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Femme,Vêtements,42,98,98,80,80,104,104,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Homme,Pulls et vestes,XS,88,92,,,,,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Homme,Pulls et vestes,S,92,96,,,,,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Homme,Pulls et vestes,M,96,100,,,,,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Homme,Pulls et vestes,L,100,104,,,,,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Homme,Pulls et vestes,XL,104,108,,,,,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Homme,Pulls et vestes,XXL,108,112,,,,,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Homme,Pantalons,XS (36),,,74,77,86,89,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Homme,Pantalons,S (38),,,78,81,90,93,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Homme,Pantalons,M (40),,,81,85,94,97,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Homme,Pantalons,L (42),,,86,89,98,101,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Homme,Pantalons,XL (44),,,90,93,102,105,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Sandro,Homme,Pantalons,XXL (46),,,94,97,106,110,,,,,Repris par un tiers,https://www.thecoolhour.com/size-guides/sandro/,,2026-12-27
+Zadig & Voltaire,Femme,Vêtements,XS (34),76,79,59,62,84,87,,,,,Repris par un tiers,https://www.saintbernard.com/pages/zadig-voltaire-size-chart,,2026-12-27
+Zadig & Voltaire,Femme,Vêtements,S (36),80,83,63,66,88,91,,,,,Repris par un tiers,https://www.saintbernard.com/pages/zadig-voltaire-size-chart,,2026-12-27
+Zadig & Voltaire,Femme,Vêtements,M (38),84,87,67,70,92,95,,,,,Repris par un tiers,https://www.saintbernard.com/pages/zadig-voltaire-size-chart,,2026-12-27
+Zadig & Voltaire,Femme,Vêtements,L (40),88,91,71,74,96,99,,,,,Repris par un tiers,https://www.saintbernard.com/pages/zadig-voltaire-size-chart,,2026-12-27
+The Kooples,Femme,Vêtements,XS,79,82,61,64,87,90,,,,,Repris par un tiers,https://shop.simon.com/pages/size-chart-the-kooples,,2026-12-27
+The Kooples,Femme,Vêtements,S,83,86,65,68,91,94,,,,,Repris par un tiers,https://shop.simon.com/pages/size-chart-the-kooples,,2026-12-27
+The Kooples,Femme,Vêtements,M,87,90,69,72,95,98,,,,,Repris par un tiers,https://shop.simon.com/pages/size-chart-the-kooples,,2026-12-27
+The Kooples,Femme,Vêtements,L,91,94,73,76,99,102,,,,,Repris par un tiers,https://shop.simon.com/pages/size-chart-the-kooples,,2026-12-27
+The Kooples,Femme,Vêtements,XL,95,98,77,80,103,106,,,,,Repris par un tiers,https://shop.simon.com/pages/size-chart-the-kooples,,2026-12-27
+The Kooples,Homme,Vêtements,XS,87,90,71,74,86,89,,,,,Repris par un tiers,https://shop.simon.com/pages/size-chart-the-kooples,,2026-12-27
+The Kooples,Homme,Vêtements,S,91,94,75,78,90,93,,,,,Repris par un tiers,https://shop.simon.com/pages/size-chart-the-kooples,,2026-12-27
+The Kooples,Homme,Vêtements,M,95,98,79,82,94,97,,,,,Repris par un tiers,https://shop.simon.com/pages/size-chart-the-kooples,,2026-12-27
+The Kooples,Homme,Vêtements,M/L,99,102,83,86,98,101,,,,,Repris par un tiers,https://shop.simon.com/pages/size-chart-the-kooples,,2026-12-27
+The Kooples,Homme,Vêtements,L,103,106,87,90,102,105,,,,,Repris par un tiers,https://shop.simon.com/pages/size-chart-the-kooples,,2026-12-27
+The Kooples,Homme,Vêtements,XL/XXL,107,110,91,94,106,109,,,,,Repris par un tiers,https://shop.simon.com/pages/size-chart-the-kooples,,2026-12-27
+Gérard Darel,Femme,Vêtements,34,83,83,69,69,90,90,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,Une autre page de la marque donne 1 à 2 cm de plus,2026-12-27
+Gérard Darel,Femme,Vêtements,36,87,87,73,73,94,94,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,Une autre page de la marque donne 1 à 2 cm de plus,2026-12-27
+Gérard Darel,Femme,Vêtements,38,91,91,77,77,98,98,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,Une autre page de la marque donne 1 à 2 cm de plus,2026-12-27
+Gérard Darel,Femme,Vêtements,40,95,95,81,81,102,102,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,Une autre page de la marque donne 1 à 2 cm de plus,2026-12-27
+Gérard Darel,Femme,Vêtements,42,99,99,85,85,106,106,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,Une autre page de la marque donne 1 à 2 cm de plus,2026-12-27
+Gérard Darel,Femme,Vêtements,44,103,103,89,89,110,110,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,Une autre page de la marque donne 1 à 2 cm de plus,2026-12-27
+Gérard Darel,Femme,Vêtements,46,107,107,93,93,114,114,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,Une autre page de la marque donne 1 à 2 cm de plus,2026-12-27
+Gérard Darel,Femme,Pantalons,34,,,71,71,90,90,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,,2026-12-27
+Gérard Darel,Femme,Pantalons,36,,,75,75,94,94,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,,2026-12-27
+Gérard Darel,Femme,Pantalons,38,,,79,79,98,98,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,,2026-12-27
+Gérard Darel,Femme,Pantalons,40,,,83,83,102,102,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,,2026-12-27
+Gérard Darel,Femme,Pantalons,42,,,87,87,106,106,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,,2026-12-27
+Gérard Darel,Femme,Pantalons,44,,,91,91,110,110,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,,2026-12-27
+Gérard Darel,Femme,Pantalons,46,,,95,95,114,114,,,,,Site de la marque,https://gerarddarel.com/en-us/faq/guide-des-tailles,,2026-12-27
+COS,Femme,Vêtements,32,77,77,63,63,84,84,,,,,Site de la marque,https://cos.com/en-eu/customer-service/size-guide,"Poitrine reprise de The Iconic, qui cite COS",2026-12-27
+COS,Femme,Vêtements,34,80,80,65,65,88,88,,,,,Site de la marque,https://cos.com/en-eu/customer-service/size-guide,"Poitrine reprise de The Iconic, qui cite COS",2026-12-27
+COS,Femme,Vêtements,36,84,84,68,68,92,92,,,,,Site de la marque,https://cos.com/en-eu/customer-service/size-guide,"Poitrine reprise de The Iconic, qui cite COS",2026-12-27
+COS,Femme,Vêtements,38,88,88,72,72,96,96,,,,,Site de la marque,https://cos.com/en-eu/customer-service/size-guide,"Poitrine reprise de The Iconic, qui cite COS",2026-12-27
+COS,Femme,Vêtements,40,92,92,76,76,99,99,,,,,Site de la marque,https://cos.com/en-eu/customer-service/size-guide,"Poitrine reprise de The Iconic, qui cite COS",2026-12-27
+COS,Femme,Vêtements,42,96,96,80,80,102,102,,,,,Site de la marque,https://cos.com/en-eu/customer-service/size-guide,"Poitrine reprise de The Iconic, qui cite COS",2026-12-27
+COS,Femme,Vêtements,44,100,100,85,85,105,105,,,,,Site de la marque,https://cos.com/en-eu/customer-service/size-guide,"Poitrine reprise de The Iconic, qui cite COS",2026-12-27
+COS,Femme,Vêtements,46,104,104,90,90,108,108,,,,,Site de la marque,https://cos.com/en-eu/customer-service/size-guide,"Poitrine reprise de The Iconic, qui cite COS",2026-12-27
+COS,Femme,Vêtements,48,,,96,96,113,113,,,,,Site de la marque,https://cos.com/en-eu/customer-service/size-guide,"Poitrine reprise de The Iconic, qui cite COS",2026-12-27
+Caroll,Femme,Vêtements,36,84,84,65,65,90,90,,,,,Repris par un tiers,https://www.placedestendances.com/fr/fr/caroll-jean-droit-taille-haute-en-coton-melange-vert-femme-9521213,Un autre site donne environ 2 cm de plus : à confirmer,2026-12-27
+Caroll,Femme,Vêtements,38,88,88,69,69,94,94,,,,,Repris par un tiers,https://www.placedestendances.com/fr/fr/caroll-jean-droit-taille-haute-en-coton-melange-vert-femme-9521213,Un autre site donne environ 2 cm de plus : à confirmer,2026-12-27
+Caroll,Femme,Vêtements,40,92,92,73,73,98,98,,,,,Repris par un tiers,https://www.placedestendances.com/fr/fr/caroll-jean-droit-taille-haute-en-coton-melange-vert-femme-9521213,Un autre site donne environ 2 cm de plus : à confirmer,2026-12-27
+Caroll,Femme,Vêtements,42,96,96,77,77,102,102,,,,,Repris par un tiers,https://www.placedestendances.com/fr/fr/caroll-jean-droit-taille-haute-en-coton-melange-vert-femme-9521213,Un autre site donne environ 2 cm de plus : à confirmer,2026-12-27
+Morgan,Femme,Vêtements,34,80,84,61,65,87,91,,,,,Repris par un tiers,https://www.espacemode.be/content/98-guide-des-tailles-morgan,,2026-12-27
+Morgan,Femme,Vêtements,36,84,88,65,69,91,95,,,,,Repris par un tiers,https://www.espacemode.be/content/98-guide-des-tailles-morgan,,2026-12-27
+Morgan,Femme,Vêtements,38,88,92,69,73,95,99,,,,,Repris par un tiers,https://www.espacemode.be/content/98-guide-des-tailles-morgan,,2026-12-27
+Morgan,Femme,Vêtements,40,92,96,73,77,99,103,,,,,Repris par un tiers,https://www.espacemode.be/content/98-guide-des-tailles-morgan,,2026-12-27
+Morgan,Femme,Vêtements,42,96,100,77,81,103,107,,,,,Repris par un tiers,https://www.espacemode.be/content/98-guide-des-tailles-morgan,,2026-12-27
+Morgan,Femme,Vêtements,44,100,104,81,85,107,111,,,,,Repris par un tiers,https://www.espacemode.be/content/98-guide-des-tailles-morgan,,2026-12-27
+Cache Cache,Femme,Vêtements,34,80,84,62,66,88,92,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-cache-cache-guide-des-tailles,,2026-12-27
+Cache Cache,Femme,Vêtements,36,84,88,66,70,92,96,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-cache-cache-guide-des-tailles,,2026-12-27
+Cache Cache,Femme,Vêtements,38,88,92,70,74,96,100,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-cache-cache-guide-des-tailles,,2026-12-27
+Cache Cache,Femme,Vêtements,40,92,96,74,78,100,104,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-cache-cache-guide-des-tailles,,2026-12-27
+Cache Cache,Femme,Vêtements,42,96,100,78,82,104,108,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-cache-cache-guide-des-tailles,,2026-12-27
+Cache Cache,Femme,Vêtements,44,100,106,82,88,108,114,,,,,Repris par un tiers,https://friptadium.com/blogs/actualites/taille-cache-cache-guide-des-tailles,,2026-12-27
+Damart,Femme,Vêtements,34,78,81,64,67,86,89,,,,,Site de la marque,https://www.damart.fr/pull-maille-fine-83011.html,Tailles au-delà du 48 à compléter,2026-12-27
+Damart,Femme,Vêtements,36,82,85,68,71,90,93,,,,,Site de la marque,https://www.damart.fr/pull-maille-fine-83011.html,Tailles au-delà du 48 à compléter,2026-12-27
+Damart,Femme,Vêtements,38,86,89,72,75,94,97,,,,,Site de la marque,https://www.damart.fr/pull-maille-fine-83011.html,Tailles au-delà du 48 à compléter,2026-12-27
+Damart,Femme,Vêtements,40,90,93,76,79,98,101,,,,,Site de la marque,https://www.damart.fr/pull-maille-fine-83011.html,Tailles au-delà du 48 à compléter,2026-12-27
+Damart,Femme,Vêtements,42,94,97,80,83,102,105,,,,,Site de la marque,https://www.damart.fr/pull-maille-fine-83011.html,Tailles au-delà du 48 à compléter,2026-12-27
+Damart,Femme,Vêtements,44,98,101,84,87,106,109,,,,,Site de la marque,https://www.damart.fr/pull-maille-fine-83011.html,Tailles au-delà du 48 à compléter,2026-12-27
+Damart,Femme,Vêtements,46,102,106,88,92,110,114,,,,,Site de la marque,https://www.damart.fr/pull-maille-fine-83011.html,Tailles au-delà du 48 à compléter,2026-12-27
+Damart,Femme,Vêtements,48,107,112,93,98,115,119,,,,,Site de la marque,https://www.damart.fr/pull-maille-fine-83011.html,Tailles au-delà du 48 à compléter,2026-12-27
+Blancheporte,Femme,Vêtements,34,78,82,60,64,86,90,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,36,82,86,64,68,90,94,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,38,86,90,68,72,94,98,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,40,90,94,72,76,98,102,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,42,94,98,76,80,102,106,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,44,98,102,80,84,106,110,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,46,102,106,84,90,110,114,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,48,106,112,90,96,114,119,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,50,112,118,96,102,119,124,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,52,118,124,102,108,124,129,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,54,124,130,108,114,129,134,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,56,130,136,114,120,134,139,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,58,136,142,120,126,139,144,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,60,142,148,126,132,144,149,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Blancheporte,Femme,Vêtements,62,148,154,132,138,149,154,,,,,Site de la marque,https://www.blancheporte.fr/fr_FR/guide-des-tailles-femme.html,,2026-12-27
+Daxon,Femme,Vêtements,36,82,86,66,71,90,93,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,38,87,90,72,77,94,98,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,40,91,94,78,81,99,102,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,42,95,98,82,85,103,106,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,44,99,102,86,89,107,110,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,46,103,106,90,93,111,114,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,48,107,113,94,100,115,119,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,50,114,119,101,106,120,124,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,52,120,125,107,112,125,129,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,54,126,131,113,118,130,134,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,56,132,137,119,127,135,139,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,58,138,143,128,135,140,144,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,60,144,149,136,143,145,149,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,62,150,155,144,151,150,154,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+Daxon,Femme,Vêtements,64,156,161,152,159,155,159,,,,,Site de la marque,https://www.daxon.fr/le_guide-des-tailles,,2026-12-27
+bonprix,Femme,Vêtements,32,74,77,60,62,84,87,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,,2026-12-27
+bonprix,Femme,Vêtements,34,78,81,63,65,88,91,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,,2026-12-27
+bonprix,Femme,Vêtements,36,82,85,66,69,92,95,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,"Le site répète 63-65 pour la taille : remplacé par 66-69, entre le 34 et le 38",2026-12-27
+bonprix,Femme,Vêtements,38,86,89,70,73,96,98,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,,2026-12-27
+bonprix,Femme,Vêtements,40,90,93,74,77,99,102,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,,2026-12-27
+bonprix,Femme,Vêtements,42,94,97,78,81,103,106,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,,2026-12-27
+bonprix,Femme,Vêtements,44,98,102,82,86,107,110,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,,2026-12-27
+bonprix,Femme,Vêtements,46,103,107,87,91,111,115,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,,2026-12-27
+bonprix,Femme,Vêtements,48,108,113,92,96,116,120,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,,2026-12-27
+bonprix,Femme,Vêtements,50,114,119,97,102,121,125,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,,2026-12-27
+bonprix,Femme,Vêtements,52,120,125,103,108,126,130,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,,2026-12-27
+bonprix,Femme,Vêtements,54,126,131,109,114,131,135,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,,2026-12-27
+bonprix,Femme,Vêtements,56,132,137,115,120,136,141,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,"Le site répète 131-135 pour le bassin : remplacé par 136-141, donné plus bas sur la page",2026-12-27
+bonprix,Femme,Vêtements,58,138,143,121,126,142,147,,,,,Site de la marque,https://fr.bonprix.ch/service-clientele/conseils/guide-des-tailles/femme/,,2026-12-27
+Nike,Homme,Chaussures,39,,,,,,,,,24.1,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,40,,,,,,,,,24.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,40.5,,,,,,,,,25,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,41,,,,,,,,,25.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,42,,,,,,,,,25.8,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,42.5,,,,,,,,,26.2,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,43,,,,,,,,,26.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,44,,,,,,,,,27.1,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,44.5,,,,,,,,,27.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,45,,,,,,,,,27.9,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,45.5,,,,,,,,,28.3,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,46,,,,,,,,,28.8,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,47,,,,,,,,,29.2,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,47.5,,,,,,,,,29.6,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,48.5,,,,,,,,,30.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Homme,Chaussures,49.5,,,,,,,,,31.3,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,18.5,,,,,,,,,10.8,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,19.5,,,,,,,,,11.6,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,21,,,,,,,,,12.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,22,,,,,,,,,13.3,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,23.5,,,,,,,,,14.2,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,25,,,,,,,,,15,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,26,,,,,,,,,15.9,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,27,,,,,,,,,16.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,27.5,,,,,,,,,17.2,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,28,,,,,,,,,17.6,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,28.5,,,,,,,,,18,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,29,,,,,,,,,18.2,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,29.5,,,,,,,,,18.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,30,,,,,,,,,18.8,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,31,,,,,,,,,19.3,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,31.5,,,,,,,,,19.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,32,,,,,,,,,20.1,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,33,,,,,,,,,20.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,34,,,,,,,,,21.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,35,,,,,,,,,21.8,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,35.5,,,,,,,,,22.2,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,36,,,,,,,,,22.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,37.5,,,,,,,,,23.2,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,38,,,,,,,,,23.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,39,,,,,,,,,24.3,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Nike,Enfant,Chaussures,40,,,,,,,,,24.6,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-nike/144.html,,2026-12-27
+Adidas,Homme,Chaussures,40,,,,,,,,,24.6,,Repris par un tiers,https://www.snowleader.com/guide-des-tailles-adidas-originals,,2026-12-27
+Adidas,Homme,Chaussures,40⅔,,,,,,,,,25,,Repris par un tiers,https://www.snowleader.com/guide-des-tailles-adidas-originals,,2026-12-27
+Adidas,Homme,Chaussures,41⅓,,,,,,,,,25.5,,Repris par un tiers,https://www.snowleader.com/guide-des-tailles-adidas-originals,,2026-12-27
+Adidas,Homme,Chaussures,42,,,,,,,,,25.9,,Repris par un tiers,https://www.snowleader.com/guide-des-tailles-adidas-originals,,2026-12-27
+Adidas,Homme,Chaussures,42⅔,,,,,,,,,26.3,,Repris par un tiers,https://www.snowleader.com/guide-des-tailles-adidas-originals,,2026-12-27
+Adidas,Homme,Chaussures,43⅓,,,,,,,,,26.7,,Repris par un tiers,https://www.snowleader.com/guide-des-tailles-adidas-originals,,2026-12-27
+Adidas,Homme,Chaussures,44,,,,,,,,,27.1,,Repris par un tiers,https://www.snowleader.com/guide-des-tailles-adidas-originals,,2026-12-27
+Adidas,Homme,Chaussures,44⅔,,,,,,,,,27.6,,Repris par un tiers,https://www.snowleader.com/guide-des-tailles-adidas-originals,,2026-12-27
+Adidas,Homme,Chaussures,45⅓,,,,,,,,,28,,Repris par un tiers,https://www.snowleader.com/guide-des-tailles-adidas-originals,,2026-12-27
+Adidas,Homme,Chaussures,46,,,,,,,,,28.4,,Repris par un tiers,https://www.snowleader.com/guide-des-tailles-adidas-originals,,2026-12-27
+Adidas,Homme,Chaussures,46⅔,,,,,,,,,28.8,,Repris par un tiers,https://www.snowleader.com/guide-des-tailles-adidas-originals,,2026-12-27
+New Balance,Homme,Chaussures,40,,,,,,,,,25,,Repris par un tiers,https://univers-crampons.fr/ckit_size_guide/guide-des-tailles-new-balance-chaussures-et-crampons/,,2026-12-27
+New Balance,Homme,Chaussures,40.5,,,,,,,,,25.5,,Repris par un tiers,https://univers-crampons.fr/ckit_size_guide/guide-des-tailles-new-balance-chaussures-et-crampons/,,2026-12-27
+New Balance,Homme,Chaussures,41.5,,,,,,,,,26,,Repris par un tiers,https://univers-crampons.fr/ckit_size_guide/guide-des-tailles-new-balance-chaussures-et-crampons/,,2026-12-27
+New Balance,Homme,Chaussures,42,,,,,,,,,26.5,,Repris par un tiers,https://univers-crampons.fr/ckit_size_guide/guide-des-tailles-new-balance-chaussures-et-crampons/,,2026-12-27
+New Balance,Homme,Chaussures,42.5,,,,,,,,,27,,Repris par un tiers,https://univers-crampons.fr/ckit_size_guide/guide-des-tailles-new-balance-chaussures-et-crampons/,,2026-12-27
+New Balance,Homme,Chaussures,43,,,,,,,,,27.5,,Repris par un tiers,https://univers-crampons.fr/ckit_size_guide/guide-des-tailles-new-balance-chaussures-et-crampons/,,2026-12-27
+New Balance,Homme,Chaussures,44,,,,,,,,,28,,Repris par un tiers,https://univers-crampons.fr/ckit_size_guide/guide-des-tailles-new-balance-chaussures-et-crampons/,,2026-12-27
+New Balance,Homme,Chaussures,44.5,,,,,,,,,28.5,,Repris par un tiers,https://univers-crampons.fr/ckit_size_guide/guide-des-tailles-new-balance-chaussures-et-crampons/,,2026-12-27
+New Balance,Homme,Chaussures,45,,,,,,,,,29,,Repris par un tiers,https://univers-crampons.fr/ckit_size_guide/guide-des-tailles-new-balance-chaussures-et-crampons/,,2026-12-27
+New Balance,Homme,Chaussures,45.5,,,,,,,,,29.5,,Repris par un tiers,https://univers-crampons.fr/ckit_size_guide/guide-des-tailles-new-balance-chaussures-et-crampons/,,2026-12-27
+New Balance,Homme,Chaussures,46.5,,,,,,,,,30,,Repris par un tiers,https://univers-crampons.fr/ckit_size_guide/guide-des-tailles-new-balance-chaussures-et-crampons/,,2026-12-27
+New Balance,Homme,Chaussures,47,,,,,,,,,30.5,,Repris par un tiers,https://univers-crampons.fr/ckit_size_guide/guide-des-tailles-new-balance-chaussures-et-crampons/,,2026-12-27
+New Balance,Homme,Chaussures,47.5,,,,,,,,,31,,Repris par un tiers,https://univers-crampons.fr/ckit_size_guide/guide-des-tailles-new-balance-chaussures-et-crampons/,,2026-12-27
+New Balance,Enfant,Chaussures,23.5,,,,,,,,,14.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,24,,,,,,,,,15,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,25,,,,,,,,,15.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,26,,,,,,,,,16,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,27.5,,,,,,,,,16.2,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,28,,,,,,,,,16.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,29,,,,,,,,,17.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,30,,,,,,,,,18,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,31,,,,,,,,,19,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,32,,,,,,,,,19.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,33,,,,,,,,,20.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,34.5,,,,,,,,,21.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,35,,,,,,,,,22,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,36,,,,,,,,,22.2,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,37,,,,,,,,,22.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,38,,,,,,,,,23.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,39,,,,,,,,,24.5,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+New Balance,Enfant,Chaussures,40,,,,,,,,,25,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-new-balance/146.html,,2026-12-27
+Geox,Femme,Chaussures,34,,,,,,,,,22,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Femme,Chaussures,35,,,,,,,,,22.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Femme,Chaussures,36,,,,,,,,,23.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Femme,Chaussures,36.5,,,,,,,,,23.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Femme,Chaussures,37,,,,,,,,,24,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Femme,Chaussures,37.5,,,,,,,,,24.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Femme,Chaussures,38,,,,,,,,,24.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Femme,Chaussures,38.5,,,,,,,,,25,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Femme,Chaussures,39,,,,,,,,,25.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Femme,Chaussures,40,,,,,,,,,26,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Femme,Chaussures,41,,,,,,,,,26.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Femme,Chaussures,42,,,,,,,,,27.3,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Femme,Chaussures,43,,,,,,,,,28,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Homme,Chaussures,39,,,,,,,,,25.1,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Homme,Chaussures,40,,,,,,,,,25.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Homme,Chaussures,41,,,,,,,,,26.3,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Homme,Chaussures,41.5,,,,,,,,,26.6,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Homme,Chaussures,42,,,,,,,,,27,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Homme,Chaussures,42.5,,,,,,,,,27.3,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Homme,Chaussures,43,,,,,,,,,27.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Homme,Chaussures,43.5,,,,,,,,,28,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Homme,Chaussures,44,,,,,,,,,28.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Homme,Chaussures,45,,,,,,,,,29.1,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Homme,Chaussures,46,,,,,,,,,29.8,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Homme,Chaussures,47,,,,,,,,,30.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,18,,,,,,,,,11,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,19,,,,,,,,,11.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,20,,,,,,,,,12.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,21,,,,,,,,,13,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,22,,,,,,,,,13.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,23,,,,,,,,,14.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,24,,,,,,,,,15,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,25,,,,,,,,,15.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,26,,,,,,,,,16.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,27,,,,,,,,,17,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,28,,,,,,,,,17.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,29,,,,,,,,,18.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,30,,,,,,,,,19,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,31,,,,,,,,,19.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,32,,,,,,,,,20.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,33,,,,,,,,,21,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,34,,,,,,,,,21.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,35,,,,,,,,,22.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,36,,,,,,,,,23,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,37,,,,,,,,,23.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,38,,,,,,,,,24.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,39,,,,,,,,,25,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,40,,,,,,,,,25.7,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Geox,Enfant,Chaussures,41,,,,,,,,,26.4,,Repris par un tiers,https://www.torfs.be/fr/tableau-des-tailles-geox/191.html,,2026-12-27
+Kickers,Enfant,Chaussures,18,,,,,,,,,11,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,19,,,,,,,,,11.7,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,20,,,,,,,,,12.4,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,21,,,,,,,,,13,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,22,,,,,,,,,13.7,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,23,,,,,,,,,14.4,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,24,,,,,,,,,15,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,25,,,,,,,,,15.7,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,26,,,,,,,,,16.4,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,27,,,,,,,,,17,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,28,,,,,,,,,17.7,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,29,,,,,,,,,18.4,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,30,,,,,,,,,19,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,31,,,,,,,,,19.7,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,32,,,,,,,,,20.4,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,33,,,,,,,,,21,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,34,,,,,,,,,21.7,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Enfant,Chaussures,35,,,,,,,,,22.4,,Site de la marque,https://www.kickers.com/fr/content/30-guide-des-pointures,La longueur du 26 est déduite des pointures voisines,2026-12-27
+Kickers,Femme,Chaussures,36,,,,,,,,,23,,Repris par un tiers,https://www.xylamodepourlui.fr/comment-taillent-les-chaussures-kickers/,,2026-12-27
+Kickers,Femme,Chaussures,37,,,,,,,,,23.7,,Repris par un tiers,https://www.xylamodepourlui.fr/comment-taillent-les-chaussures-kickers/,,2026-12-27
+Kickers,Femme,Chaussures,38,,,,,,,,,24.4,,Repris par un tiers,https://www.xylamodepourlui.fr/comment-taillent-les-chaussures-kickers/,,2026-12-27
+Kickers,Femme,Chaussures,39,,,,,,,,,25,,Repris par un tiers,https://www.xylamodepourlui.fr/comment-taillent-les-chaussures-kickers/,,2026-12-27
+Kickers,Femme,Chaussures,40,,,,,,,,,25.7,,Repris par un tiers,https://www.xylamodepourlui.fr/comment-taillent-les-chaussures-kickers/,,2026-12-27
+Kickers,Femme,Chaussures,41,,,,,,,,,26.4,,Repris par un tiers,https://www.xylamodepourlui.fr/comment-taillent-les-chaussures-kickers/,,2026-12-27
+Kickers,Homme,Chaussures,40,,,,,,,,,25.7,,Repris par un tiers,https://www.xylamodepourlui.fr/comment-taillent-les-chaussures-kickers/,,2026-12-27
+Kickers,Homme,Chaussures,41,,,,,,,,,26.4,,Repris par un tiers,https://www.xylamodepourlui.fr/comment-taillent-les-chaussures-kickers/,,2026-12-27
+Kickers,Homme,Chaussures,42,,,,,,,,,27,,Repris par un tiers,https://www.xylamodepourlui.fr/comment-taillent-les-chaussures-kickers/,,2026-12-27
+Kickers,Homme,Chaussures,43,,,,,,,,,27.7,,Repris par un tiers,https://www.xylamodepourlui.fr/comment-taillent-les-chaussures-kickers/,,2026-12-27
+Kickers,Homme,Chaussures,44,,,,,,,,,28.4,,Repris par un tiers,https://www.xylamodepourlui.fr/comment-taillent-les-chaussures-kickers/,,2026-12-27
+Kickers,Homme,Chaussures,45,,,,,,,,,29,,Repris par un tiers,https://www.xylamodepourlui.fr/comment-taillent-les-chaussures-kickers/,,2026-12-27
+Kickers,Homme,Chaussures,46,,,,,,,,,29.7,,Repris par un tiers,https://www.xylamodepourlui.fr/comment-taillent-les-chaussures-kickers/,,2026-12-27
+Veja,Enfant,Chaussures,21,,,,,,,,,12.6,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,22,,,,,,,,,13.3,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,23,,,,,,,,,14,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,24,,,,,,,,,14.6,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,25,,,,,,,,,15.3,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,26,,,,,,,,,16,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,27,,,,,,,,,16.6,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,28,,,,,,,,,17.3,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,29,,,,,,,,,18,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,30,,,,,,,,,18.6,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,31,,,,,,,,,19.3,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,32,,,,,,,,,20,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,33,,,,,,,,,20.6,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,34,,,,,,,,,21.3,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,35,,,,,,,,,22,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,36,,,,,,,,,22.6,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,37,,,,,,,,,23.3,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,38,,,,,,,,,24,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Enfant,Chaussures,39,,,,,,,,,24.6,,Site de la marque,https://www.veja-store.com/fr_nc/sizeguide,,2026-12-27
+Veja,Homme,Chaussures,38,,,,,,,,,24,,Repris par un tiers,https://www.esprit-masculin.fr/comment-taille-les-veja/,Pointures au-delà du 43 à compléter,2026-12-27
+Veja,Homme,Chaussures,39,,,,,,,,,24.7,,Repris par un tiers,https://www.esprit-masculin.fr/comment-taille-les-veja/,Pointures au-delà du 43 à compléter,2026-12-27
+Veja,Homme,Chaussures,40,,,,,,,,,25.3,,Repris par un tiers,https://www.esprit-masculin.fr/comment-taille-les-veja/,Pointures au-delà du 43 à compléter,2026-12-27
+Veja,Homme,Chaussures,41,,,,,,,,,26,,Repris par un tiers,https://www.esprit-masculin.fr/comment-taille-les-veja/,Pointures au-delà du 43 à compléter,2026-12-27
+Veja,Homme,Chaussures,42,,,,,,,,,26.7,,Repris par un tiers,https://www.esprit-masculin.fr/comment-taille-les-veja/,Pointures au-delà du 43 à compléter,2026-12-27
+Veja,Homme,Chaussures,43,,,,,,,,,27.3,,Repris par un tiers,https://www.esprit-masculin.fr/comment-taille-les-veja/,Pointures au-delà du 43 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,18,,,,,,,,,11.3,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,19,,,,,,,,,11.9,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,20,,,,,,,,,12.5,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,21,,,,,,,,,13.1,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,22,,,,,,,,,13.7,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,23,,,,,,,,,14.3,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,24,,,,,,,,,14.9,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,25,,,,,,,,,15.5,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,26,,,,,,,,,16.1,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,27,,,,,,,,,16.8,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,28,,,,,,,,,17.4,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,29,,,,,,,,,18,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,30,,,,,,,,,18.7,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Bisgaard,Enfant,Chaussures,31,,,,,,,,,19.3,,Repris par un tiers,https://gambin.co/blog/mesure-pied-enfant/,Pointures au-delà du 31 à compléter,2026-12-27
+Celio,Homme,Pantalons,34,,,68,68,,,,,,,Site de la marque,https://www.celio.com/fr-fr/guide-taille/guide-des-tailles-pantalons.html,La lettre change selon le guide jeans ou pantalons : fiez-vous au chiffre,2026-12-27
+Celio,Homme,Pantalons,36,,,72,72,,,,,,,Site de la marque,https://www.celio.com/fr-fr/guide-taille/guide-des-tailles-pantalons.html,La lettre change selon le guide jeans ou pantalons : fiez-vous au chiffre,2026-12-27
+Celio,Homme,Pantalons,38,,,76,76,,,,,,,Site de la marque,https://www.celio.com/fr-fr/guide-taille/guide-des-tailles-pantalons.html,La lettre change selon le guide jeans ou pantalons : fiez-vous au chiffre,2026-12-27
+Celio,Homme,Pantalons,40,,,80,80,,,,,,,Site de la marque,https://www.celio.com/fr-fr/guide-taille/guide-des-tailles-pantalons.html,La lettre change selon le guide jeans ou pantalons : fiez-vous au chiffre,2026-12-27
+Celio,Homme,Pantalons,42,,,84,84,,,,,,,Site de la marque,https://www.celio.com/fr-fr/guide-taille/guide-des-tailles-pantalons.html,La lettre change selon le guide jeans ou pantalons : fiez-vous au chiffre,2026-12-27
+Celio,Homme,Pantalons,44,,,88,88,,,,,,,Site de la marque,https://www.celio.com/fr-fr/guide-taille/guide-des-tailles-pantalons.html,La lettre change selon le guide jeans ou pantalons : fiez-vous au chiffre,2026-12-27
+Celio,Homme,Pantalons,46,,,92,92,,,,,,,Site de la marque,https://www.celio.com/fr-fr/guide-taille/guide-des-tailles-pantalons.html,La lettre change selon le guide jeans ou pantalons : fiez-vous au chiffre,2026-12-27
+Celio,Homme,Pantalons,48,,,96,96,,,,,,,Site de la marque,https://www.celio.com/fr-fr/guide-taille/guide-des-tailles-pantalons.html,La lettre change selon le guide jeans ou pantalons : fiez-vous au chiffre,2026-12-27
+Celio,Homme,Pantalons,50,,,100,100,,,,,,,Site de la marque,https://www.celio.com/fr-fr/guide-taille/guide-des-tailles-pantalons.html,La lettre change selon le guide jeans ou pantalons : fiez-vous au chiffre,2026-12-27
+Celio,Homme,Pantalons,52,,,104,104,,,,,,,Site de la marque,https://www.celio.com/fr-fr/guide-taille/guide-des-tailles-pantalons.html,La lettre change selon le guide jeans ou pantalons : fiez-vous au chiffre,2026-12-27
+Celio,Homme,Pantalons,54,,,108,108,,,,,,,Site de la marque,https://www.celio.com/fr-fr/guide-taille/guide-des-tailles-pantalons.html,La lettre change selon le guide jeans ou pantalons : fiez-vous au chiffre,2026-12-27

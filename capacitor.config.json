@@ -1,0 +1,7 @@
+{
+  "appId": "fr.sizelle.app",
+  "appName": "Sizelle",
+  "webDir": "www",
+  "backgroundColor": "#ffd42e",
+  "plugins": { "SystemBars": { "style": "LIGHT" } }
+}

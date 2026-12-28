@@ -1,5 +1,5 @@
 // Réseau d'abord, copie locale si le téléphone est hors connexion.
-const C = 'sizelle-4';
+const C = 'sizelle-5';
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'style.css', 'config.js', 'tailles.js', 'moteur.js', 'appli.js', 'avatar.js', 'three.module.min.js', 'jost.woff2', 'icone-192.png', 'confidentialite.html'])));
   self.skipWaiting();

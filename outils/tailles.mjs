@@ -55,6 +55,12 @@ for (const l of lire('collants.csv')) {
   const ou = l.marque + ' ' + l.taille, g = grille(l.marque, 'Femme', 'Collants'), deja = g.z.some((z) => z[0] === l.taille);
   pose(g, l, [l.taille, null, null, null, null, null, null, ...['hauteur_min', 'hauteur_max', 'poids_min', 'poids_max'].map((k) => nb(l[k], ou))]); if (deja) lignes--;
 }
+// Sites : w = adresse du site, l = recherche directe quand elle est connue et vérifiée ({q} = les mots cherchés).
+for (const l of lire('sites.csv')) {
+  const m = marques.get(l.marque); if (!m) throw new Error('Marque inconnue dans sites.csv : ' + l.marque);
+  if (!/^[a-z0-9.-]+$/.test(l.site)) throw new Error('Site illisible : ' + l.marque); m.w = l.site;
+  if (l.recherche) { if (!/^https:\/\/[^ ]*\{q\}/.test(l.recherche)) throw new Error('Recherche illisible : ' + l.marque); m.l = l.recherche; }
+}
 const M = [...marques.values()].sort((a, b) => a.n.localeCompare(b.n, 'fr'));
 const maj = M.flatMap((m) => m.g.map((g) => g.d)).sort().at(-1);
 const j = JSON.stringify({ format: 1, maj, marques: M });

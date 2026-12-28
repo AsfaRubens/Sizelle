@@ -28,6 +28,7 @@ Dans l'appli, « Réglages », puis « Donner votre avis sur Sizelle », ou dans
 ## Ajouter une marque
 
 1. Ajoutez ses lignes dans `donnees/grilles.csv` (ou `donnees/dessous.csv` pour la lingerie, `donnees/collants.csv` pour les collants), avec la source et la date.
+   Pour l'écran « Chercher », ajoutez aussi l'adresse de son site dans `donnees/sites.csv`.
 2. Déposez le fichier sur GitHub : la liste `tailles.json` est refaite et mise en ligne toute seule. `node outils/tailles.mjs` fait la même chose sur un ordinateur, et signale les lignes mal remplies.
 3. Les applications déjà installées reçoivent la nouvelle liste à leur prochaine ouverture avec du réseau. Hors connexion, elles gardent la dernière liste reçue.
 

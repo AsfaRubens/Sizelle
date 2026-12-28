@@ -93,7 +93,28 @@ const puces = (nom, L, val, a) => `<div class="puces" role="group" aria-label="$
 const estFav = (n) => D.favs.includes(n);
 const etoile = (n) => `<button class="fav" data-a="fav:${h(n)}" aria-pressed="${estFav(n)}" aria-label="${h(n)} en favori"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.8 6.3.8-4.6 4.3 1.2 6.3L12 17.1l-5.6 3.1 1.2-6.3L3 9.6l6.3-.8z"/></svg></button>`;
 const choixMarques = (N, sel) => { const o = (L) => L.map((n) => `<option ${n === sel ? 'selected' : ''}>${h(n)}</option>`).join(''), F = N.filter(estFav), A = N.filter((n) => !estFav(n)); return F.length ? `<optgroup label="Vos favorites">${o(F)}</optgroup><optgroup label="Les autres">${o(A)}</optgroup>` : o(N); };
-const nav = (ou) => `<nav aria-label="Navigation">${[['fiche', 'Fiche'], ['rayon', 'Rayons'], ['essayage', 'Essayage'], ['marque', 'Marques']].map(([r, t]) => `<button data-a="va:${r}"${r === ou ? ' aria-current="page"' : ''}>${t}</button>`).join('')}</nav>`;
+// ---------- Recherche : des mots, puis un lien vers la marque ----------
+// Vêtement, genre (m, f, mp et fp au pluriel), rayon qui donne la taille.
+const ARTICLES = [['Robe', 'f', 'robes'], ['T-shirt', 'm', 'hauts'], ['Chemise', 'f', 'hauts'], ['Pull', 'm', 'hauts'], ['Veste', 'f', 'manteaux'], ['Manteau', 'm', 'manteaux'], ['Jean', 'm', 'bas'], ['Pantalon', 'm', 'bas'], ['Jupe', 'f', 'bas'], ['Short', 'm', 'bas'], ['Baskets', 'fp', 'chaussures'], ['Soutien-gorge', 'm', 'soutiens'], ['Culotte', 'f', 'culottes'], ['Collants', 'mp', 'collants']];
+const FEMME = ['Robe', 'Jupe', 'Soutien-gorge', 'Culotte', 'Collants'];
+const TEINTES = [['Noir', '#1d1a16', 'noire'], ['Blanc', '#ffffff', 'blanche'], ['Gris', '#9a9a9a', 'grise'], ['Bleu', '#2f5d9b', 'bleue'], ['Rouge', '#c8202f', 'rouge'], ['Rose', '#f28bb5', 'rose'], ['Vert', '#3f7d55', 'verte'], ['Beige', '#d9c3a0', 'beige']];
+const articlesDe = (type) => {
+  const L = type === 'bebe' ? [['Body', 'm', ''], ['Pyjama', 'm', ''], ['T-shirt', 'm', ''], ['Pull', 'm', ''], ['Pantalon', 'm', ''], ['Robe', 'f', ''], ['Manteau', 'm', ''], ['Chaussures', 'fp', 'chaussures']] : ARTICLES.filter(([n, , r]) => (!['homme', 'garcon'].includes(type) || !FEMME.includes(n)) && (type === 'femme' || !['soutiens', 'culottes', 'collants'].includes(r)));
+  return M.TYPES[type].adulte ? L : L.map(([n, g, r]) => [n, g, r === 'chaussures' ? r : 'vetements']);
+};
+const ch = { a: 'Robe', c: 'Noir', p: '' };
+const motsCh = (p) => {
+  const a = articlesDe(p.type).find((x) => x[0] === ch.a) || articlesDe(p.type)[0], t = TEINTES.find((x) => x[0] === ch.c), c = !t ? '' : a[1][0] === 'm' ? t[0].toLowerCase() + (a[1] === 'mp' && !/s$/.test(t[0]) ? 's' : '') : t[2] + (a[1] === 'fp' ? 's' : '');
+  const titre = [a[0], c, ch.p.trim()].filter(Boolean).join(' '), qui = M.TYPES[p.type].adulte && FEMME.includes(a[0]) ? '' : M.TYPES[p.type].nom.toLowerCase();
+  return { titre, q: (titre[0].toLowerCase() + titre.slice(1) + ' ' + qui).trim() };
+};
+const lienCh = (p, n) => {
+  const { q } = motsCh(p), e = encodeURIComponent, G = 'https://www.google.com/search?'; if (!n) return G + 'tbm=shop&q=' + e(q);
+  const m = M.donnees.marques.find((x) => x.n === n) || {};
+  if (/^https:\/\/[^ ]*\{q\}/.test(m.l || '')) return m.l.replace('{q}', () => e(q));
+  return G + 'q=' + e(/^[a-z0-9.-]+$/.test(m.w || '') ? q + ' site:' + m.w : q + ' ' + n);
+};
+const nav = (ou) => `<nav aria-label="Navigation">${[['fiche', 'Fiche'], ['rayon', 'Rayons'], ['chercher', 'Chercher'], ['essayage', 'Essayage'], ['marque', 'Marques']].map(([r, t]) => `<button data-a="va:${r}"${r === ou ? ' aria-current="page"' : ''}>${t}</button>`).join('')}</nav>`;
 const cm = (p, k) => `${p.est[k] ? 'env. ' : ''}${vg(p.m[k])} ${MESURES[k].u || 'cm'}`;
 const manqueTxt = (p, r) => { const L = M.manque(p, r).map((k) => MESURES[k].titre.toLowerCase()); return L.length > 1 ? L.slice(0, -1).join(', ') + ' et ' + L.at(-1) : L[0] || ''; };
 const resume = (p) => { if (aRemesurer(p)) return ['À remesurer', 1]; const t = adulte(p) ? (p.type === 'femme' && M.frequente(p, 'robes')) || M.frequente(p, 'bas') || M.frequente(p, 'hauts') : p.m.st && M.frequente(p, 'vetements'), s = p.m.pied && M.frequente(p, 'chaussures'); return t || s ? [[t, s && 'pointure ' + s].filter(Boolean).join(', '), 0] : ['À mesurer', 1]; };
@@ -180,6 +201,22 @@ ${favSeul && D.favs.length && L.length && !L.some((x) => estFav(x.marque)) ? '<p
 ${[...L.filter((x) => estFav(x.marque)), ...(favSeul && D.favs.length ? [] : L.filter((x) => !estFav(x.marque)))].map((x) => ligne(p, x)).join('')}</main>${nav('rayon')}`;
 },
 
+chercher() {
+  const p = moi(), A = articlesDe(p.type); if (!A.some((x) => x[0] === ch.a)) ch.a = A[0][0];
+  const a = A.find((x) => x[0] === ch.a), r = a[2], L = M.toutes(p, r), man = M.manque(p, r), vus = new Set(L.map((x) => x.marque));
+  const T = [...L.map((x) => [x.marque, x]), ...M.couvre(p.type, r).map((m) => m.n || m).filter((n) => !vus.has(n)).map((n) => [n, null])];
+  const F = T.filter(([n]) => estFav(n)), N = favSeul && D.favs.length ? F : [...F, ...T.filter(([n]) => !estFav(n))];
+  return `<header class="jaune tete"><div class="barre">${retour(p.nom, 'va:fiche')}<span>Que cherche-t-on ?</span></div>${puces('Vêtement', A.map(([n]) => [n, n]), ch.a, 'ch-a').replace('class="puces"', 'class="puces defile"')}
+<div class="teintes" role="group" aria-label="Couleur">${TEINTES.map(([n, c]) => `<button data-a="ch-c:${n}" aria-label="${n}" aria-pressed="${ch.c === n}" style="background:${c}"></button>`).join('')}</div>
+<label class="precis"><span>Préciser</span><input id="precis" maxlength="40" autocomplete="off" enterkeyhint="done" placeholder="longue, en lin, à fleurs…" value="${h(ch.p)}"></label></header>
+<main class="plein" style="gap:0"><h1 style="font-size:28px" id="ch-titre" aria-live="polite">${h(motsCh(p).titre)}</h1><p class="note" style="margin:4px 0 10px">La taille ${h(/^[aeiouyhéèêâî]/i.test(p.nom) ? 'd’' : 'de ')}${h(p.nom)} dans chaque marque. « Voir » ouvre la recherche sur le site de la marque, ou sur Google.</p>
+${!L.length && man.length ? `<div class="conseil" style="margin-bottom:12px"><h3>Pour connaître la taille : ${h(manqueTxt(p, r))}</h3><button class="gros" style="margin-top:12px" data-a="mesurer:${man[0]}">Mesurer</button></div>` : ''}
+${T.length && D.favs.length ? `<label class="coche" style="font-size:17px;padding-bottom:6px"><input type="checkbox" data-c="favseul" ${favSeul ? 'checked' : ''}>Mes favorites seulement</label>` : ''}
+${N.length ? '' : '<p>Aucune de vos marques favorites ici.</p>'}
+${N.map(([n, x]) => `<div class="cherche">${etoile(n)}<h3>${h(n)}</h3><strong${!x || x.hors ? ' class="hors"' : ''}>${h(!x ? '–' : x.hors ? 'Hors grille' : r === 'soutiens' ? M.systeme(x.g.z[x.on[0]], D.sys) : M.nom(x))}</strong><a data-lien="${h(n)}" href="${h(lienCh(p, n))}" target="_blank" rel="noopener noreferrer" aria-label="Voir chez ${h(n)}">Voir</a></div>`).join('')}
+<a class="gros vide" style="margin-top:18px" data-lien="" href="${h(lienCh(p, ''))}" target="_blank" rel="noopener noreferrer">Comparer les prix sur Google</a></main>${nav('chercher')}`;
+},
+
 essayage() {
   const p = moi(), a = adulte(p), P = [['jean', 'Jean'], ...(p.type === 'homme' || p.type === 'garcon' ? [] : [['robe', 'Robe']]), ['pull', 'Pull']]; if (!P.some((x) => x[0] === ess.t)) ess.t = 'jean';
   const r = a ? { jean: 'bas', robe: 'robes', pull: 'hauts' }[ess.t] : 'vetements', L = M.toutes(p, r), x = L.find((y) => y.marque === ess.m) || L.find((y) => !y.hors) || L[0];
@@ -264,7 +301,8 @@ function rendre(garde) {
   const act = document.activeElement, foc = garde && act && app.contains(act) ? (act.id ? '#' + act.id : act.dataset.a ? `[data-a="${CSS.escape(act.dataset.a)}"]` : act.dataset.c ? `[data-c="${act.dataset.c}"]` : act.dataset.b ? `[data-b="${act.dataset.b}"]${act.dataset.k ? `[data-k="${act.dataset.k}"]` : ''}` : '') : '';
   if (!['famille', 'personne', 'reglages'].includes(ecran.n) && !moi()) ecran = { n: 'famille' };
   if (ecran.n === 'personne' && !br?.type) ecran = { n: 'famille' }; if (ecran.n === 'avis' && !av) ecran = { n: 'rayon' };
-  const y = scrollY; vueAv = null; AV?.toile.remove(); app.innerHTML = ECRANS[ecran.n]();
+  const y = scrollY, dx = $('.defile')?.scrollLeft; vueAv = null; AV?.toile.remove(); app.innerHTML = ECRANS[ecran.n]();
+  { const d = $('.defile'), s = d?.querySelector('[aria-pressed=true]'); if (d) { d.scrollLeft = garde && dx || 0; if (s) { const a = s.offsetLeft - 20, z = s.offsetLeft + s.offsetWidth + 20 - d.clientWidth; if (d.scrollLeft > a) d.scrollLeft = a; else if (d.scrollLeft < z) d.scrollLeft = z; } } }
   if (garde) { scrollTo(0, y); if (foc) $(foc)?.focus({ preventScroll: true }); } else { scrollTo(0, 0); if (prec && prec !== ecran.n) { const t = $('h1'); if (t) { t.tabIndex = -1; t.style.outline = 'none'; t.focus({ preventScroll: true }); } } }
   prec = ecran.n; const e = ecran.n;
   requestAnimationFrame(() => setTimeout(async () => { if (sans3D()) return; if (!AV) { await avatarPret; if (avEtat === 'echec') return rendre(true); } if (ecran.n !== e) return; monter(); if (e === 'silhouette') formes(); portraitsManquants(); }));
@@ -292,6 +330,7 @@ const ACTIONS = {
   'art-plus': () => { const p = moi(), pub = M.TYPES[p.type].pub, G = M.donnees.marques.flatMap((m) => m.g.map((g, i) => ({ m, g, i })).filter(({ g }) => pub.includes(g.p) && g.r !== 'Soutien-gorge' && g.z.some((z) => ['b', 'w', 'h'].some((k) => M.mil(z, k) != null)))), x = G[br.art.g]; articles.push({ marque: x.m.n, g: x.i, t: br.art.t }); rendre(1); },
   'art-moins': (i) => { articles.splice(+i, 1); rendre(1); },
   'art-ok': () => { const p = moi(); for (const [k, v] of Object.entries(M.deduire(articles))) { pose(p, k, v); p.est[k] = 1; } articles = []; br = null; sauve(); va('fiche'); },
+  'ch-a': (a) => { ch.a = a; rendre(1); }, 'ch-c': (c) => { ch.c = ch.c === c ? '' : c; rendre(1); },
   fav: (n) => { D.favs = estFav(n) ? D.favs.filter((x) => x !== n) : [...D.favs, n]; if (!D.favs.length) favSeul = false; sauve(); rendre(1); },
   rayon: (r) => { ray = r; ouvert = ''; if (ecran.n === 'rayon') rendre(1); else va('rayon'); }, detail: (m) => { ouvert = ouvert === m ? '' : m; rendre(1); }, sys: (s) => { D.sys = s; sauve(); rendre(1); },
   essaie: (m) => { ess = { t: { hauts: 'pull', bas: 'jean', robes: 'robe', vetements: 'pull' }[ray], m, i: null }; va('essayage'); }, 'ess-t': (t) => { ess.t = t; ess.i = null; rendre(1); AV?.tourne(); }, 'ess-i': (i) => { ess.i = +i; ess.m = $('[data-c=ess-m]').value; rendre(1); }, tourne: () => AV?.tourne(),
@@ -305,8 +344,9 @@ const ACTIONS = {
 app.addEventListener('click', (e) => { const b = e.target.closest('[data-a]'); if (!b || b.disabled) return; const [a, ...r] = b.dataset.a.split(':'); ACTIONS[a]?.(r.join(':')); });
 app.addEventListener('change', (e) => { const c = e.target.dataset.c, v = e.target.value; if (!c) return;
   if (c === 'masque') { D.masque = e.target.checked; sauve(); } if (c === 'croissance') { moi().croissance = e.target.checked; sauve(); } if (c === 'favseul') favSeul = e.target.checked; if (c === 'mq') mq = v; if (c === 'ess-m') { ess.m = v; ess.i = null; } if (c === 'art-g') br.art = { g: +v, t: 0 }; if (c === 'art-t') br.art.t = +v; rendre(1); });
-app.addEventListener('input', (e) => { if (e.target.id === 'nom') { br.nom = e.target.value; msg = ''; $('#titre').textContent = br.nom.trim() ? 'Voici ' + br.nom.trim() : 'Qui est-ce ?'; $('#err').hidden = true; } if (e.target.id === 'val') { $('.reg').classList.remove('neuf'); apercu(); } });
-app.addEventListener('keydown', (e) => { if (e.key !== 'Enter') return; if (e.target.id === 'nom') ACTIONS['br-ok'](); if (e.target.id === 'val') ACTIONS['mes-ok'](); });
+app.addEventListener('input', (e) => { if (e.target.id === 'nom') { br.nom = e.target.value; msg = ''; $('#titre').textContent = br.nom.trim() ? 'Voici ' + br.nom.trim() : 'Qui est-ce ?'; $('#err').hidden = true; } if (e.target.id === 'precis') { ch.p = e.target.value; const p = moi(); $('#ch-titre').textContent = motsCh(p).titre; for (const l of app.querySelectorAll('[data-lien]')) l.href = lienCh(p, l.dataset.lien); }
+  if (e.target.id === 'val') { $('.reg').classList.remove('neuf'); apercu(); } });
+app.addEventListener('keydown', (e) => { if (e.key !== 'Enter') return; if (e.target.id === 'nom') ACTIONS['br-ok'](); if (e.target.id === 'precis') e.target.blur(); if (e.target.id === 'val') ACTIONS['mes-ok'](); });
 
 // Boutons + et − : un appui, ou un appui maintenu.
 let rep = null;
